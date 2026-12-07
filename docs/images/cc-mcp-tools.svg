@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="952" height="304" viewBox="0 0 952 304">
+<rect width="952" height="304" rx="10" fill="#1e1e1e"/>
+<rect width="952" height="28" rx="10" fill="#2d2d2d"/><rect y="18" width="952" height="10" fill="#2d2d2d"/>
+<circle cx="18" cy="14" r="6" fill="#ff5f57"/><circle cx="38" cy="14" r="6" fill="#febc2e"/><circle cx="58" cy="14" r="6" fill="#28c840"/>
+<text x="476.0" y="18" fill="#9da5b4" font-family="sans-serif" font-size="12" text-anchor="middle">Claude Code  /mcp → plugin:hybrid-assist → View tools</text>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="14" xml:space="preserve">
+<text x="30.8" y="51" fill="#d4d4d4" font-weight="bold" textLength="369.6" lengthAdjust="spacingAndGlyphs">Tools for plugin:hybrid-assist:hybrid-assist</text>
+<text x="30.8" y="69" fill="#949494" textLength="58.8" lengthAdjust="spacingAndGlyphs">9 tools</text>
+<text x="30.8" y="105" fill="#afd7ff" textLength="8.4" lengthAdjust="spacingAndGlyphs">❯</text>
+<text x="47.6" y="105" fill="#afd7ff" textLength="294.0" lengthAdjust="spacingAndGlyphs">Delegate task to local/hosted model</text>
+<text x="366.8" y="105" fill="#949494" textLength="84.0" lengthAdjust="spacingAndGlyphs">open-world</text>
+<text x="14.0" y="123" fill="#d4d4d4" textLength="352.8" lengthAdjust="spacingAndGlyphs">    Independent review                    </text>
+<text x="366.8" y="123" fill="#949494" textLength="184.8" lengthAdjust="spacingAndGlyphs">read-only · open-world</text>
+<text x="14.0" y="141" fill="#d4d4d4" textLength="352.8" lengthAdjust="spacingAndGlyphs">    Implementation plan                   </text>
+<text x="366.8" y="141" fill="#949494" textLength="184.8" lengthAdjust="spacingAndGlyphs">read-only · open-world</text>
+<text x="14.0" y="159" fill="#d4d4d4" textLength="352.8" lengthAdjust="spacingAndGlyphs">    Compare models                        </text>
+<text x="366.8" y="159" fill="#949494" textLength="184.8" lengthAdjust="spacingAndGlyphs">read-only · open-world</text>
+<text x="14.0" y="177" fill="#d4d4d4" textLength="352.8" lengthAdjust="spacingAndGlyphs">    Explain routing                       </text>
+<text x="366.8" y="177" fill="#949494" textLength="75.6" lengthAdjust="spacingAndGlyphs">read-only</text>
+<text x="14.0" y="195" fill="#d4d4d4" textLength="352.8" lengthAdjust="spacingAndGlyphs">    Model capabilities                    </text>
+<text x="366.8" y="195" fill="#949494" textLength="75.6" lengthAdjust="spacingAndGlyphs">read-only</text>
+<text x="14.0" y="213" fill="#d4d4d4" textLength="352.8" lengthAdjust="spacingAndGlyphs">    Status                                </text>
+<text x="366.8" y="213" fill="#949494" textLength="75.6" lengthAdjust="spacingAndGlyphs">read-only</text>
+<text x="14.0" y="231" fill="#d4d4d4" textLength="352.8" lengthAdjust="spacingAndGlyphs">    Benchmark models                      </text>
+<text x="366.8" y="231" fill="#949494" textLength="84.0" lengthAdjust="spacingAndGlyphs">open-world</text>
+<text x="14.0" y="249" fill="#d4d4d4" textLength="352.8" lengthAdjust="spacingAndGlyphs">    Draft (deprecated)                    </text>
+<text x="366.8" y="249" fill="#949494" textLength="184.8" lengthAdjust="spacingAndGlyphs">read-only · open-world</text>
+<text x="30.8" y="285" fill="#949494" textLength="403.2" lengthAdjust="spacingAndGlyphs">↑/↓ to navigate · Enter to view · Esc to go back</text>
+</g></svg>

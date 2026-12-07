@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500">
+<style>.h{font:700 28px Arial;fill:#172033}.t{font:700 18px Arial;fill:#172033}.s{font:14px Arial;fill:#475569}.d{font:700 14px Arial;fill:#15803d}.b{stroke-width:2;rx:14;ry:14}</style>
+<rect width="1500" height="500" fill="#f8fafc"/>
+<text x="750" y="55" text-anchor="middle" class="h">Implementation Roadmap (as delivered in v2.0.0)</text>
+<text x="750" y="88" text-anchor="middle" class="s">Each phase ships a working slice; Phase 1 is the first end-to-end milestone (local delegation).</text>
+<rect x="30" y="130" width="210" height="220" fill="#e2e8f0" stroke="#475569" class="b"/>
+<text x="135" y="170" text-anchor="middle" class="t">Phase 0</text>
+<text x="135" y="205" text-anchor="middle" class="t">Fresh start</text>
+<text x="135" y="245" text-anchor="middle" class="s">0.2.0 code removed</text>
+<text x="135" y="268" text-anchor="middle" class="s">decisions recorded</text>
+<text x="135" y="320" text-anchor="middle" class="d">✓ done · tested</text>
+<path d="M240 240 H264" stroke="#64748b" stroke-width="3" fill="none"/>
+<rect x="270" y="130" width="210" height="220" fill="#dbeafe" stroke="#2563eb" class="b"/>
+<text x="375" y="170" text-anchor="middle" class="t">Phase 1</text>
+<text x="375" y="205" text-anchor="middle" class="t">Local slice</text>
+<text x="375" y="245" text-anchor="middle" class="s">Ollama · discovery · router</text>
+<text x="375" y="268" text-anchor="middle" class="s">hybrid_delegate · gate · skill</text>
+<text x="375" y="320" text-anchor="middle" class="d">✓ done · tested</text>
+<path d="M480 240 H504" stroke="#64748b" stroke-width="3" fill="none"/>
+<rect x="510" y="130" width="210" height="220" fill="#dcfce7" stroke="#16a34a" class="b"/>
+<text x="615" y="170" text-anchor="middle" class="t">Phase 2</text>
+<text x="615" y="205" text-anchor="middle" class="t">Policy + hosted</text>
+<text x="615" y="245" text-anchor="middle" class="s">classification · redaction</text>
+<text x="615" y="268" text-anchor="middle" class="s">bounded escalation · breaker</text>
+<text x="615" y="320" text-anchor="middle" class="d">✓ done · tested</text>
+<path d="M720 240 H744" stroke="#64748b" stroke-width="3" fill="none"/>
+<rect x="750" y="130" width="210" height="220" fill="#f3e8ff" stroke="#9333ea" class="b"/>
+<text x="855" y="170" text-anchor="middle" class="t">Phase 3</text>
+<text x="855" y="205" text-anchor="middle" class="t">Collaboration</text>
+<text x="855" y="245" text-anchor="middle" class="s">sequential · independent</text>
+<text x="855" y="268" text-anchor="middle" class="s">comparison · provenance</text>
+<text x="855" y="320" text-anchor="middle" class="d">✓ done · tested</text>
+<path d="M960 240 H984" stroke="#64748b" stroke-width="3" fill="none"/>
+<rect x="990" y="130" width="210" height="220" fill="#fef3c7" stroke="#d97706" class="b"/>
+<text x="1095" y="170" text-anchor="middle" class="t">Phase 4</text>
+<text x="1095" y="205" text-anchor="middle" class="t">Evidence + tools</text>
+<text x="1095" y="245" text-anchor="middle" class="s">benchmark · route · status</text>
+<text x="1095" y="268" text-anchor="middle" class="s">CLI · installer</text>
+<text x="1095" y="320" text-anchor="middle" class="d">✓ done · tested</text>
+<path d="M1200 240 H1224" stroke="#64748b" stroke-width="3" fill="none"/>
+<rect x="1230" y="130" width="210" height="220" fill="#fee2e2" stroke="#dc2626" class="b"/>
+<text x="1335" y="170" text-anchor="middle" class="t">Phase 5</text>
+<text x="1335" y="205" text-anchor="middle" class="t">Hardening</text>
+<text x="1335" y="245" text-anchor="middle" class="s">security + injection tests</text>
+<text x="1335" y="268" text-anchor="middle" class="s">traces · docs · validate</text>
+<text x="1335" y="320" text-anchor="middle" class="d">✓ done · tested</text>
+<text x="750" y="410" text-anchor="middle" class="s">Order fixed after review: the milestone takes a minimal slice of discovery, routing, the MCP tool and validation together,</text>
+<text x="750" y="432" text-anchor="middle" class="s">instead of waiting for Phase 2 (routing) and Phase 4 (MCP) as in the first draft of the plan.</text>
+<text x="750" y="470" text-anchor="middle" class="s">Next (post-2.0): live-tested hosted provider · larger benchmark · optional MCP SDK migration · structured MCP output.</text>
+</svg>

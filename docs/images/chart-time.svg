@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="266" viewBox="0 0 760 266" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="760" height="266" fill="#ffffff" rx="8"/>
+<text x="20" y="30" font-size="17" font-weight="600" fill="#191919">Wall-clock time per task (lower is better)</text>
+<text x="20" y="50" font-size="12.5" fill="#666666">The summary runs used FreeLLMAPI&#x27;s slow &#x27;fusion&#x27; route (50–80 s); pinned to auto it took 9 s.</text>
+<rect x="20" y="63" width="11" height="11" rx="2" fill="#257de0"/><text x="36" y="73" font-size="12.5" fill="#191919">Claude alone</text>
+<rect x="134" y="63" width="11" height="11" rx="2" fill="#f47230"/><text x="150" y="73" font-size="12.5" fill="#191919">+ Ollama, then FreeLLMAPI</text>
+<rect x="339" y="63" width="11" height="11" rx="2" fill="#00b894"/><text x="355" y="73" font-size="12.5" fill="#191919">+ FreeLLMAPI only (no GPU)</text>
+<text x="20" y="126.0" font-size="13" fill="#191919">Root cause from a 300 KB log</text>
+<g><title>Claude alone, Root cause from a 300 KB log: 24 s (mean of 3 runs)</title><path d="M230,92 h81.28333333333332 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-81.28333333333332 z" fill="#257de0"/><text x="321.2833333333333" y="106" font-size="12" fill="#191919">24 s<tspan fill="#666666"></tspan></text></g>
+<g><title>+ Ollama, then FreeLLMAPI, Root cause from a 300 KB log: 47 s (mean of 2 runs)</title><path d="M230,112 h161.2 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-161.2 z" fill="#f47230"/><text x="401.2" y="126" font-size="12" fill="#191919">47 s<tspan fill="#666666">  (+94%)</tspan></text></g>
+<g><title>+ FreeLLMAPI only (no GPU), Root cause from a 300 KB log: 23 s (mean of 2 runs)</title><path d="M230,132 h77.54999999999998 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-77.54999999999998 z" fill="#00b894"/><text x="317.54999999999995" y="146" font-size="12" fill="#191919">23 s<tspan fill="#666666">  (-4%)</tspan></text></g>
+<text x="20" y="216.0" font-size="13" fill="#191919">Summary of a 148 KB doc</text>
+<g><title>Claude alone, Summary of a 148 KB doc: 17 s (mean of 3 runs)</title><path d="M230,182 h56.783333333333324 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-56.783333333333324 z" fill="#257de0"/><text x="296.7833333333333" y="196" font-size="12" fill="#191919">17 s<tspan fill="#666666"></tspan></text></g>
+<g><title>+ Ollama, then FreeLLMAPI, Summary of a 148 KB doc: 92 s (mean of 2 runs)</title><path d="M230,202 h317.475 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-317.475 z" fill="#f47230"/><text x="557.475" y="216" font-size="12" fill="#191919">92 s<tspan fill="#666666">  (+429%)</tspan></text></g>
+<g><title>+ FreeLLMAPI only (no GPU), Summary of a 148 KB doc: 104 s (mean of 2 runs)</title><path d="M230,222 h359.65 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-359.65 z" fill="#00b894"/><text x="599.65" y="236" font-size="12" fill="#191919">104 s<tspan fill="#666666">  (+498%)</tspan></text></g>
+<line x1="230" y1="86" x2="230" y2="246" stroke="#bbbbbb"/>
+</svg>

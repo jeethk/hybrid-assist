@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="880" viewBox="0 0 1400 880">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3z" fill="#64748b"/></marker><style>
+.h{font:700 29px Arial;fill:#172033}.t{font:700 18px Arial;fill:#172033}.s{font:15px Arial;fill:#475569}
+.b{stroke-width:2;rx:16;ry:16}.l{stroke:#64748b;stroke-width:3;fill:none;marker-end:url(#a)}
+</style></defs>
+<rect width="1400" height="880" fill="#f8fafc"/>
+<text x="700" y="55" text-anchor="middle" class="h">Hybrid Assist 2.0 — Delegation Sequence</text>
+<rect x="500" y="95" width="400" height="80" fill="#ede9fe" stroke="#7c3aed" class="b"/>
+<text x="700" y="128" text-anchor="middle" class="t">1 · Claude Code receives task</text><text x="700" y="153" text-anchor="middle" class="s">Decides whether delegation adds value</text>
+<path d="M700 175 V220" class="l"/>
+<rect x="450" y="230" width="500" height="90" fill="#dbeafe" stroke="#2563eb" class="b"/>
+<text x="700" y="266" text-anchor="middle" class="t">2 · hybrid_delegate MCP call</text><text x="700" y="292" text-anchor="middle" class="s">Task, bounded context, constraints and strategy</text>
+<path d="M700 320 V365" class="l"/>
+<rect x="450" y="375" width="500" height="90" fill="#fef3c7" stroke="#d97706" class="b"/>
+<text x="700" y="411" text-anchor="middle" class="t">3 · Policy + routing decision</text><text x="700" y="437" text-anchor="middle" class="s">Check classification, model capability and availability</text>
+<path d="M700 465 V505 H350 V550" class="l"/>
+<path d="M700 505 H1050 V550" class="l"/>
+<rect x="120" y="560" width="460" height="110" fill="#dcfce7" stroke="#16a34a" class="b"/>
+<text x="350" y="600" text-anchor="middle" class="t">4A · Local Ollama inference</text><text x="350" y="630" text-anchor="middle" class="s">Generate structured proposal and evidence</text>
+<rect x="820" y="560" width="460" height="110" fill="#dbeafe" stroke="#2563eb" class="b"/>
+<text x="1050" y="600" text-anchor="middle" class="t">4B · Hosted escalation (conditional)</text><text x="1050" y="630" text-anchor="middle" class="s">Only after local gate fails and policy permits</text>
+<path d="M350 670 V715 H700 V750" class="l"/>
+<path d="M1050 670 V715 H700" class="l"/>
+<rect x="450" y="760" width="500" height="85" fill="#ede9fe" stroke="#7c3aed" class="b"/>
+<text x="700" y="795" text-anchor="middle" class="t">5 · Claude reviews and finalizes</text><text x="700" y="820" text-anchor="middle" class="s">No delegated model writes files or executes commands</text>
+</svg>

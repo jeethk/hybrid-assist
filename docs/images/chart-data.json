@@ -1,0 +1,42 @@
+{
+ "T1-logs": [
+  [
+   "Claude alone",
+   0.1887,
+   3,
+   24.4
+  ],
+  [
+   "+ Ollama, then FreeLLMAPI",
+   0.1003,
+   2,
+   47.2
+  ],
+  [
+   "+ FreeLLMAPI only (no GPU)",
+   0.0969,
+   2,
+   23.3
+  ]
+ ],
+ "T3-summary": [
+  [
+   "Claude alone",
+   0.2264,
+   3,
+   17.4
+  ],
+  [
+   "+ Ollama, then FreeLLMAPI",
+   0.0621,
+   2,
+   91.8
+  ],
+  [
+   "+ FreeLLMAPI only (no GPU)",
+   0.0944,
+   2,
+   103.9
+  ]
+ ]
+}

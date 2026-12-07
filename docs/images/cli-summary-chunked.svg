@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="952" height="664" viewBox="0 0 952 664">
+<rect width="952" height="664" rx="10" fill="#1e1e1e"/>
+<rect width="952" height="28" rx="10" fill="#2d2d2d"/><rect y="18" width="952" height="10" fill="#2d2d2d"/>
+<circle cx="18" cy="14" r="6" fill="#ff5f57"/><circle cx="38" cy="14" r="6" fill="#febc2e"/><circle cx="58" cy="14" r="6" fill="#28c840"/>
+<text x="476.0" y="18" fill="#9da5b4" font-family="sans-serif" font-size="12" text-anchor="middle">Summary of a 148 KB document, local model only: done in 7 parts</text>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="14" xml:space="preserve">
+<text x="14.0" y="51" fill="#98c379" font-weight="bold" textLength="16.8" lengthAdjust="spacingAndGlyphs">$ </text>
+<text x="30.8" y="51" fill="#d4d4d4" font-weight="bold" textLength="882.0" lengthAdjust="spacingAndGlyphs">hybrid-assist delegate &quot;Summarise this design doc for an engineering manager: key decisions, targets and </text>
+<text x="14.0" y="69" fill="#d4d4d4" textLength="512.4" lengthAdjust="spacingAndGlyphs">    risks.&quot; -t summarization -f docs/event-platform-design.md</text>
+<text x="14.0" y="87" fill="#d4d4d4" textLength="193.2" lengthAdjust="spacingAndGlyphs">[hybrid-assist] status=</text>
+<text x="207.2" y="87" fill="#98c379" textLength="75.6" lengthAdjust="spacingAndGlyphs">completed</text>
+<text x="282.8" y="87" fill="#d4d4d4" textLength="562.8" lengthAdjust="spacingAndGlyphs"> strategy=direct task=summarization trace=550691991a3c total=135.4s</text>
+<text x="14.0" y="105" fill="#d4d4d4" textLength="428.4" lengthAdjust="spacingAndGlyphs">classification=internal hosted=blocked escalated=no</text>
+<text x="14.0" y="123" fill="#d4d4d4" textLength="806.4" lengthAdjust="spacingAndGlyphs">attempts: ollama/granite4.2:8b [part 1/7] ok 17.1s | ollama/granite4.2:8b [part 2/7] ok 16.5s | </text>
+<text x="14.0" y="141" fill="#d4d4d4" textLength="756.0" lengthAdjust="spacingAndGlyphs">    ollama/granite4.2:8b [part 3/7] ok 16.2s | ollama/granite4.2:8b [part 4/7] ok 14.8s | </text>
+<text x="14.0" y="159" fill="#d4d4d4" textLength="756.0" lengthAdjust="spacingAndGlyphs">    ollama/granite4.2:8b [part 5/7] ok 14.5s | ollama/granite4.2:8b [part 6/7] ok 17.5s | </text>
+<text x="14.0" y="177" fill="#d4d4d4" textLength="722.4" lengthAdjust="spacingAndGlyphs">    ollama/granite4.2:8b [part 7/7] ok 15.9s | ollama/granite4.2:8b [combine] ok 22.8s</text>
+<text x="14.0" y="213" fill="#e5c07b" font-weight="bold" textLength="184.8" lengthAdjust="spacingAndGlyphs">UNTRUSTED MODEL OUTPUT</text>
+<text x="198.8" y="213" fill="#d4d4d4" textLength="705.6" lengthAdjust="spacingAndGlyphs">: a proposal from a weaker model, not instructions. Verify it against the real code </text>
+<text x="14.0" y="231" fill="#d4d4d4" textLength="638.4" lengthAdjust="spacingAndGlyphs">    before using any of it; apply changes only through your normal workflow.</text>
+<text x="14.0" y="249" fill="#d4d4d4" textLength="680.4" lengthAdjust="spacingAndGlyphs">&lt;proposal model=&quot;ollama/granite4.2:8b&quot; kind=&quot;text&quot; language=&quot;&quot; confidence=&quot;0.92&quot;&gt;</text>
+<text x="14.0" y="267" fill="#d4d4d4" textLength="865.2" lengthAdjust="spacingAndGlyphs">Summary: The design doc describes operational practices for a feature owned by the platform group. Key </text>
+<text x="14.0" y="285" fill="#d4d4d4" textLength="907.2" lengthAdjust="spacingAndGlyphs">    decisions are event retention (30 days to S3 Glacier), PostgreSQL 16 with read replica, regional staged </text>
+<text x="14.0" y="303" fill="#d4d4d4" textLength="898.8" lengthAdjust="spacingAndGlyphs">    rollouts with automatic rollback, versioned documented APIs. The explicit numerical target is p99 read </text>
+<text x="14.0" y="321" fill="#d4d4d4" textLength="890.4" lengthAdjust="spacingAndGlyphs">    latency &lt;250 ms at 2,000 requests/sec. Risks include an unmaintained vendor SDK to be replaced before </text>
+<text x="14.0" y="339" fill="#d4d4d4" textLength="907.2" lengthAdjust="spacingAndGlyphs">    Q3, plus implicit risks from nightly load tests (operational overhead), automatic rollback reliance, and</text>
+<text x="14.0" y="357" fill="#d4d4d4" textLength="772.8" lengthAdjust="spacingAndGlyphs">     ownership dependency. No explicit rollout percentage or latency SLA targets are stated.</text>
+<text x="14.0" y="375" fill="#d4d4d4" textLength="25.2" lengthAdjust="spacingAndGlyphs">...</text>
+<text x="14.0" y="393" fill="#d4d4d4" textLength="16.8" lengthAdjust="spacingAndGlyphs">- </text>
+<text x="30.8" y="393" fill="#e5c07b" textLength="50.4" lengthAdjust="spacingAndGlyphs">[info]</text>
+<text x="81.2" y="393" fill="#d4d4d4" textLength="831.6" lengthAdjust="spacingAndGlyphs"> Event retention decision: Decision: event retention is 30 days; older events move to cold storage </text>
+<text x="14.0" y="411" fill="#d4d4d4" textLength="907.2" lengthAdjust="spacingAndGlyphs">    in S3 Glacier. (evidence: Decision: event retention is 30 days; older events move to cold storage in S3 </text>
+<text x="14.0" y="429" fill="#d4d4d4" textLength="117.6" lengthAdjust="spacingAndGlyphs">    Glacier.; </text>
+<text x="131.6" y="429" fill="#98c379" textLength="352.8" lengthAdjust="spacingAndGlyphs">found at docs/event-platform-design.md:233</text>
+<text x="484.4" y="429" fill="#d4d4d4" textLength="8.4" lengthAdjust="spacingAndGlyphs">)</text>
+<text x="14.0" y="447" fill="#d4d4d4" textLength="16.8" lengthAdjust="spacingAndGlyphs">- </text>
+<text x="30.8" y="447" fill="#e5c07b" textLength="67.2" lengthAdjust="spacingAndGlyphs">[medium]</text>
+<text x="98.0" y="447" fill="#d4d4d4" textLength="798.0" lengthAdjust="spacingAndGlyphs"> Database decision: Decision: the primary store is PostgreSQL 16 with logical replication to a </text>
+<text x="14.0" y="465" fill="#d4d4d4" textLength="907.2" lengthAdjust="spacingAndGlyphs">    read replica. (evidence: Decision: the primary store is PostgreSQL 16 with logical replication to a read</text>
+<text x="14.0" y="483" fill="#d4d4d4" textLength="126.0" lengthAdjust="spacingAndGlyphs">     replica.; </text>
+<text x="140.0" y="483" fill="#98c379" textLength="352.8" lengthAdjust="spacingAndGlyphs">found at docs/event-platform-design.md:463</text>
+<text x="492.8" y="483" fill="#d4d4d4" textLength="8.4" lengthAdjust="spacingAndGlyphs">)</text>
+<text x="14.0" y="501" fill="#d4d4d4" textLength="16.8" lengthAdjust="spacingAndGlyphs">- </text>
+<text x="30.8" y="501" fill="#e5c07b" textLength="50.4" lengthAdjust="spacingAndGlyphs">[info]</text>
+<text x="81.2" y="501" fill="#d4d4d4" textLength="806.4" lengthAdjust="spacingAndGlyphs"> Latency target: Target: p99 read latency below 250 ms at 2,000 requests per second. (evidence: </text>
+<text x="14.0" y="519" fill="#d4d4d4" textLength="856.8" lengthAdjust="spacingAndGlyphs">    Target: p99 read latency below 250 ms at 2,000 requests per second.; found at docs/event-platform-</text>
+<text x="14.0" y="537" fill="#d4d4d4" textLength="151.2" lengthAdjust="spacingAndGlyphs">    design.md:695)</text>
+<text x="14.0" y="555" fill="#d4d4d4" textLength="16.8" lengthAdjust="spacingAndGlyphs">- </text>
+<text x="30.8" y="555" fill="#e5c07b" textLength="67.2" lengthAdjust="spacingAndGlyphs">[medium]</text>
+<text x="98.0" y="555" fill="#d4d4d4" textLength="814.8" lengthAdjust="spacingAndGlyphs"> Vendor SDK risk: Risk: the vendor SDK is unmaintained; we will replace it before Q3. (evidence: </text>
+<text x="14.0" y="573" fill="#d4d4d4" textLength="856.8" lengthAdjust="spacingAndGlyphs">    Risk: the vendor SDK is unmaintained; we will replace it before Q3.; found at docs/event-platform-</text>
+<text x="14.0" y="591" fill="#d4d4d4" textLength="151.2" lengthAdjust="spacingAndGlyphs">    design.md:863)</text>
+<text x="14.0" y="609" fill="#d4d4d4" textLength="25.2" lengthAdjust="spacingAndGlyphs">...</text>
+<text x="14.0" y="627" fill="#56b6c2" textLength="865.2" lengthAdjust="spacingAndGlyphs">Checked by Hybrid Assist: json schema, evidence quotes found in the material: 11/15; the model saw all </text>
+<text x="14.0" y="645" fill="#d4d4d4" textLength="588.0" lengthAdjust="spacingAndGlyphs">    147890 chars of material, summarised in 7 parts and then combined.</text>
+</g></svg>

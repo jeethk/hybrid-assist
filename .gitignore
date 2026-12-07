@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+*:Zone.Identifier
+.env
+.env.*
+
+# per-project data policy: each user creates their own (hybrid-assist policy init)
+.hybrid-assist/

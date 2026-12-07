@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f2937"/><stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="220" fill="url(#bg)"/>
+  <!-- orchestrator: Claude-side node -->
+  <circle cx="270" cy="512" r="118" fill="#257de0"/>
+  <circle cx="270" cy="512" r="52" fill="#ffffff"/>
+  <!-- connectors -->
+  <g stroke="#94a3b8" stroke-width="30" stroke-linecap="round" fill="none">
+    <path d="M388,512 C470,512 470,300 560,300"/>
+    <path d="M388,512 H560"/>
+    <path d="M388,512 C470,512 470,724 560,724"/>
+  </g>
+  <!-- three model layers: local, tier 1, tier 2 -->
+  <rect x="560" y="236" width="250" height="128" rx="40" fill="#00b894"/>
+  <rect x="560" y="448" width="250" height="128" rx="40" fill="#f47230"/>
+  <rect x="560" y="660" width="250" height="128" rx="40" fill="#f2a600"/>
+  <!-- check mark on the local layer -->
+  <path d="M628,300 l38,38 l76,-76" stroke="#ffffff" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g fill="#ffffff" opacity="0.9">
+    <rect x="620" y="497" width="130" height="30" rx="15"/>
+    <rect x="620" y="709" width="130" height="30" rx="15"/>
+  </g>
+</svg>

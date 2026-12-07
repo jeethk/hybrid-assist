@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="952" height="268" viewBox="0 0 952 268">
+<rect width="952" height="268" rx="10" fill="#1e1e1e"/>
+<rect width="952" height="28" rx="10" fill="#2d2d2d"/><rect y="18" width="952" height="10" fill="#2d2d2d"/>
+<circle cx="18" cy="14" r="6" fill="#ff5f57"/><circle cx="38" cy="14" r="6" fill="#febc2e"/><circle cx="58" cy="14" r="6" fill="#28c840"/>
+<text x="476.0" y="18" fill="#9da5b4" font-family="sans-serif" font-size="12" text-anchor="middle">Writing a new test file with --write-to</text>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="14" xml:space="preserve">
+<text x="14.0" y="51" fill="#98c379" font-weight="bold" textLength="16.8" lengthAdjust="spacingAndGlyphs">$ </text>
+<text x="30.8" y="51" fill="#d4d4d4" font-weight="bold" textLength="882.0" lengthAdjust="spacingAndGlyphs">hybrid-assist delegate &#x27;Write pytest unit tests for src/billing.py covering normal cases and every error </text>
+<text x="14.0" y="69" fill="#d4d4d4" textLength="898.8" lengthAdjust="spacingAndGlyphs">    path. Import from billing; src is on sys.path.&#x27; -t test_generation -l python -f src/billing.py --write-</text>
+<text x="14.0" y="87" fill="#d4d4d4" textLength="235.2" lengthAdjust="spacingAndGlyphs">    to tests/test_billing.py</text>
+<text x="14.0" y="105" fill="#d4d4d4" textLength="193.2" lengthAdjust="spacingAndGlyphs">[hybrid-assist] status=</text>
+<text x="207.2" y="105" fill="#98c379" textLength="75.6" lengthAdjust="spacingAndGlyphs">completed</text>
+<text x="282.8" y="105" fill="#d4d4d4" textLength="571.2" lengthAdjust="spacingAndGlyphs"> strategy=direct task=test_generation trace=1e9fd31fc3a4 total=66.3s</text>
+<text x="14.0" y="123" fill="#d4d4d4" textLength="428.4" lengthAdjust="spacingAndGlyphs">classification=internal hosted=blocked escalated=no</text>
+<text x="14.0" y="141" fill="#d4d4d4" textLength="386.4" lengthAdjust="spacingAndGlyphs">attempts: ollama/qwen3.5:9b [primary] ok 66.3s</text>
+<text x="14.0" y="177" fill="#d4d4d4" textLength="25.2" lengthAdjust="spacingAndGlyphs">...</text>
+<text x="14.0" y="195" fill="#e5c07b" font-weight="bold" textLength="117.6" lengthAdjust="spacingAndGlyphs">WROTE NEW FILE</text>
+<text x="131.6" y="195" fill="#d4d4d4" textLength="756.0" lengthAdjust="spacingAndGlyphs"> tests/test_billing.py with the proposal above. It is on disk already: do not re-type it. </text>
+<text x="14.0" y="213" fill="#d4d4d4" textLength="907.2" lengthAdjust="spacingAndGlyphs">    Review it as shown here, fix only what is wrong with Edit, run it (tests: run them), or delete the file </text>
+<text x="14.0" y="231" fill="#d4d4d4" textLength="176.4" lengthAdjust="spacingAndGlyphs">    if you reject it.</text>
+<text x="14.0" y="249" fill="#56b6c2" textLength="814.8" lengthAdjust="spacingAndGlyphs">Checked by Hybrid Assist: json schema, python compiles; the model saw all 1754 chars of material.</text>
+</g></svg>

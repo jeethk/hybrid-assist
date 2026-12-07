@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="952" height="322" viewBox="0 0 952 322">
+<rect width="952" height="322" rx="10" fill="#1e1e1e"/>
+<rect width="952" height="28" rx="10" fill="#2d2d2d"/><rect y="18" width="952" height="10" fill="#2d2d2d"/>
+<circle cx="18" cy="14" r="6" fill="#ff5f57"/><circle cx="38" cy="14" r="6" fill="#febc2e"/><circle cx="58" cy="14" r="6" fill="#28c840"/>
+<text x="476.0" y="18" fill="#9da5b4" font-family="sans-serif" font-size="12" text-anchor="middle">hybrid-assist status  (local Ollama + FreeLLMAPI)</text>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="14" xml:space="preserve">
+<text x="14.0" y="51" fill="#98c379" font-weight="bold" textLength="16.8" lengthAdjust="spacingAndGlyphs">$ </text>
+<text x="30.8" y="51" fill="#d4d4d4" font-weight="bold" textLength="168.0" lengthAdjust="spacingAndGlyphs">hybrid-assist status</text>
+<text x="14.0" y="69" fill="#d4d4d4" textLength="159.6" lengthAdjust="spacingAndGlyphs">hybrid-assist 2.4.0</text>
+<text x="30.8" y="87" fill="#98c379" textLength="42.0" lengthAdjust="spacingAndGlyphs">[OK ]</text>
+<text x="72.8" y="87" fill="#d4d4d4" textLength="235.2" lengthAdjust="spacingAndGlyphs"> ollama       local  0.40.18</text>
+<text x="30.8" y="105" fill="#98c379" textLength="42.0" lengthAdjust="spacingAndGlyphs">[OK ]</text>
+<text x="72.8" y="105" fill="#d4d4d4" textLength="176.4" lengthAdjust="spacingAndGlyphs"> FreeLLMAPI   hosted </text>
+<text x="14.0" y="123" fill="#d4d4d4" textLength="882.0" lengthAdjust="spacingAndGlyphs">  - ollama/granite4.2:8b                 loaded caps=logs,extraction,summarization,general verified: not </text>
+<text x="14.0" y="141" fill="#d4d4d4" textLength="126.0" lengthAdjust="spacingAndGlyphs">    benchmarked</text>
+<text x="14.0" y="159" fill="#d4d4d4" textLength="898.8" lengthAdjust="spacingAndGlyphs">  - ollama/mimo-v2.6:latest              caps=reasoning,writing,review,summarization,general verified: not </text>
+<text x="14.0" y="177" fill="#d4d4d4" textLength="126.0" lengthAdjust="spacingAndGlyphs">    benchmarked</text>
+<text x="14.0" y="195" fill="#d4d4d4" textLength="865.2" lengthAdjust="spacingAndGlyphs">  - ollama/qwen3.5:9b                    caps=coding,review,reasoning,general verified: not benchmarked</text>
+<text x="14.0" y="213" fill="#d4d4d4" textLength="226.8" lengthAdjust="spacingAndGlyphs">  hosted inference: enabled</text>
+<text x="14.0" y="231" fill="#d4d4d4" textLength="898.8" lengthAdjust="spacingAndGlyphs">    tier 1 FreeLLMAPI: openai http://127.0.0.1:31415/v1 model=auto,gpt-oss-120b key=set ready=True models=2</text>
+<text x="14.0" y="249" fill="#d4d4d4" textLength="890.4" lengthAdjust="spacingAndGlyphs">  escalation order: local: ollama -&gt; hosted tier 1: FreeLLMAPI (auto,gpt-oss-120b) -&gt; Claude (handles the </text>
+<text x="14.0" y="267" fill="#d4d4d4" textLength="378.0" lengthAdjust="spacingAndGlyphs">    task itself when every layer above fails)</text>
+<text x="14.0" y="285" fill="#d4d4d4" textLength="159.6" lengthAdjust="spacingAndGlyphs">  workspace: ~/demo</text>
+<text x="14.0" y="303" fill="#d4d4d4" textLength="588.0" lengthAdjust="spacingAndGlyphs">    policy: ~/demo/.hybrid-assist/policy.toml; classification=internal</text>
+</g></svg>

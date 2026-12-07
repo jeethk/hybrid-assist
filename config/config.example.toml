@@ -1,0 +1,62 @@
+# Hybrid Assist user configuration: ~/.config/hybrid-assist/config.toml
+#
+# Precedence for each [general] key: plugin option > HYBRID_ASSIST_<KEY> env var > this file > default.
+# API keys are NEVER read from this file. Use the plugin options dialog (secure storage)
+# or an environment variable named by api_key_env.
+
+[general]
+# ollama_base_url = "http://127.0.0.1:11434"
+# ollama_num_ctx = 8192           # minimum context window requested from Ollama
+# ollama_max_num_ctx = 16384      # upper bound; larger windows use more VRAM (12 GB RTX 3060)
+# ollama_keep_alive = "10m"       # how long Ollama keeps a model loaded after a call
+# ollama_preload = "auto"         # load at plugin start: auto (best benchmarked) | off | <model name>
+# local_timeout_seconds = 240
+# overall_deadline_seconds = 420  # whole delegation, all attempts included
+# max_attempts = 2                # model calls per delegation in auto/direct (primary + 1 escalation)
+# max_context_chars = 24000       # sent to a LOCAL model; must fit its context window
+# hosted_max_context_chars = 300000  # sent to a HOSTED model: big logs and documents go whole
+# max_file_bytes = 1000000        # larger files are read only up to this size
+# condense_logs_over = 20000     # log_analysis/debugging: condense larger logs (0 = never)
+# write_new_files = false         # let hybrid_delegate write checked drafts to NEW files (write_to)
+# min_delegate_chars = 8000       # reviews/summaries/log analysis on less material are not delegated (0 = off)
+# default_classification = "internal"   # for workspaces without .hybrid-assist/policy.toml
+# hosted_enabled = false
+# trace_enabled = true            # ~/.local/state/hybrid-assist/traces.jsonl (no prompts or outputs)
+
+# Extra hosted providers, beyond hosted tiers 1 and 2 in the plugin options.
+# They are tried after tier 2, in the order listed here.
+# Any OpenAI-compatible or Anthropic-compatible endpoint works. Check the
+# provider's own documentation for the correct base URL and model ids.
+#
+# Terminal-only use (no Claude Code): the plugin options do not exist there, so add a
+# gateway such as FreeLLMAPI here and export its key in your shell (export FREELLMAPI_KEY=...):
+#
+# hosted_enabled = true
+# [[hosted]]
+# name = "FreeLLMAPI"
+# api_type = "openai"
+# base_url = "http://127.0.0.1:31415/v1"
+# model = "auto, gpt-oss-120b"
+# api_key_env = "FREELLMAPI_KEY"
+#
+# [[hosted]]
+# name = "kilo"                   # referenced by workspace policies: hosted_providers = ["kilo"]
+# api_type = "openai"             # openai | anthropic
+# base_url = "https://<gateway-host>/<path>/v1"
+# model = "<model-id>"
+# api_key_env = "KILO_API_KEY"    # name of the environment variable holding the key
+# context_length = 128000
+# timeout_seconds = 120
+# capabilities = ["coding", "review", "reasoning", "writing", "logs", "extraction", "summarization", "general"]
+
+# Capability overrides for discovered models (by id "ollama/<name>" or bare name).
+# Capabilities: coding, review, reasoning, writing, logs, extraction, summarization, general.
+# Benchmark results (hybrid-assist benchmark) are tracked separately as verified evidence.
+#
+# [models."qwen3.5:9b"]
+# capabilities = ["coding", "review", "reasoning", "general"]
+# priority = 60                   # 0-100
+# enabled = true
+#
+# [models."granite4.2:8b"]
+# capabilities = ["logs", "extraction", "summarization", "general"]

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666"/></marker>
+  </defs>
+  <rect width="900" height="470" rx="10" fill="#ffffff"/>
+  <text x="24" y="34" font-size="18" font-weight="600" fill="#191919">How Hybrid Assist works</text>
+  <text x="24" y="54" font-size="12.5" fill="#666">Claude (or you, from the terminal) decides what to hand off. The plugin decides where it runs, checks the result, and hands it back.</text>
+
+  <!-- entry points -->
+  <rect x="24" y="86" width="190" height="104" rx="10" fill="#eaf2fd" stroke="#257de0"/>
+  <text x="119" y="112" font-size="14" font-weight="600" text-anchor="middle" fill="#191919">Claude Code</text>
+  <text x="119" y="132" font-size="12" text-anchor="middle" fill="#444">with Claude Pro / Max or an</text>
+  <text x="119" y="148" font-size="12" text-anchor="middle" fill="#444">API key: Claude is the</text>
+  <text x="119" y="164" font-size="12" text-anchor="middle" fill="#444">orchestrator and final reviewer</text>
+  <rect x="24" y="214" width="190" height="86" rx="10" fill="#f3f3f3" stroke="#999"/>
+  <text x="119" y="240" font-size="14" font-weight="600" text-anchor="middle" fill="#191919">hybrid-assist CLI</text>
+  <text x="119" y="260" font-size="12" text-anchor="middle" fill="#444">no Claude needed: local</text>
+  <text x="119" y="276" font-size="12" text-anchor="middle" fill="#444">models in your terminal</text>
+
+  <!-- plugin -->
+  <rect x="268" y="86" width="290" height="270" rx="10" fill="#fff7f1" stroke="#f47230"/>
+  <text x="413" y="112" font-size="14" font-weight="600" text-anchor="middle" fill="#191919">Hybrid Assist (MCP server)</text>
+  <g font-size="12.5" fill="#191919">
+    <text x="288" y="142">1  Data policy: may the data leave?</text>
+    <text x="288" y="166">2  Reads files by path (Claude doesn't)</text>
+    <text x="288" y="190">3  Shrinks: condenses big logs, splits</text>
+    <text x="306" y="206">big documents for small local models</text>
+    <text x="288" y="230">4  Routes by rules, no tokens spent:</text>
+    <text x="306" y="246">best model for the task type</text>
+    <text x="288" y="270">5  Checks the answer: schema, code</text>
+    <text x="306" y="286">compiles, quotes found at file:line</text>
+    <text x="288" y="310">6  Fails? Escalates to the next layer</text>
+    <text x="288" y="334">7  Optional: saves a checked draft as a new file</text>
+  </g>
+
+  <!-- layers -->
+  <rect x="612" y="86" width="264" height="66" rx="10" fill="#e6f8f4" stroke="#00b894"/>
+  <text x="628" y="112" font-size="14" font-weight="600" fill="#191919">① Local: Ollama</text>
+  <text x="628" y="132" font-size="12" fill="#444">free, private, on your GPU</text>
+  <rect x="612" y="166" width="264" height="66" rx="10" fill="#e6f8f4" stroke="#00b894"/>
+  <text x="628" y="192" font-size="14" font-weight="600" fill="#191919">② Hosted tier 1: FreeLLMAPI</text>
+  <text x="628" y="212" font-size="12" fill="#444">free hosted models, if policy allows</text>
+  <rect x="612" y="246" width="264" height="66" rx="10" fill="#e6f8f4" stroke="#00b894" stroke-dasharray="5 4"/>
+  <text x="628" y="272" font-size="14" font-weight="600" fill="#191919">③ Hosted tier 2 (optional)</text>
+  <text x="628" y="292" font-size="12" fill="#444">any OpenAI / Anthropic-style API</text>
+  <text x="754" y="340" font-size="12" fill="#666">All fail? Claude</text><text x="754" y="356" font-size="12" fill="#666">does it itself.</text>
+
+  <g stroke="#666" stroke-width="1.6" fill="none">
+    <path d="M214,128 H266" marker-end="url(#a)"/>
+    <path d="M214,256 H240 V200 H266" marker-end="url(#a)"/>
+    <path d="M558,119 H610" marker-end="url(#a)"/>
+    <path d="M744,152 V164" marker-end="url(#a)"/>
+    <path d="M744,232 V244" marker-end="url(#a)"/>
+    <path d="M612,395 H119 V302" marker-end="url(#a)" stroke-dasharray="0"/>
+    <path d="M744,312 V395 H612"/>
+    <path d="M413,356 V395"/>
+  </g>
+  <rect x="300" y="378" width="230" height="34" rx="17" fill="#ffffff" stroke="#666"/>
+  <text x="415" y="400" font-size="12.5" text-anchor="middle" fill="#191919">checked proposal goes back</text>
+  <text x="24" y="440" font-size="12.5" fill="#444">Claude reviews the proposal: it spot-checks the cited lines instead of re-reading everything, fixes what's wrong and applies changes.</text>
+  <text x="24" y="458" font-size="12.5" fill="#444">That is where the savings come from: big input read by the plugin, long output typed by a cheaper model.</text>
+</svg>

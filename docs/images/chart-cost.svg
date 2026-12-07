@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="266" viewBox="0 0 760 266" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="760" height="266" fill="#ffffff" rx="8"/>
+<text x="20" y="30" font-size="17" font-weight="600" fill="#191919">Claude usage per task (API-price equivalent, lower is better)</text>
+<text x="20" y="50" font-size="12.5" fill="#666666">Mean of 2–3 measured headless Claude Code runs per bar; every run passed the task check. Hybrid Assist 2.4.</text>
+<rect x="20" y="63" width="11" height="11" rx="2" fill="#257de0"/><text x="36" y="73" font-size="12.5" fill="#191919">Claude alone</text>
+<rect x="134" y="63" width="11" height="11" rx="2" fill="#f47230"/><text x="150" y="73" font-size="12.5" fill="#191919">+ Ollama, then FreeLLMAPI</text>
+<rect x="339" y="63" width="11" height="11" rx="2" fill="#00b894"/><text x="355" y="73" font-size="12.5" fill="#191919">+ FreeLLMAPI only (no GPU)</text>
+<text x="20" y="126.0" font-size="13" fill="#191919">Root cause from a 300 KB log</text>
+<g><title>Claude alone, Root cause from a 300 KB log: $0.189 (mean of 3 runs)</title><path d="M230,92 h300.8015384615385 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-300.8015384615385 z" fill="#257de0"/><text x="540.8015384615385" y="106" font-size="12" fill="#191919">$0.189<tspan fill="#666666"></tspan></text></g>
+<g><title>+ Ollama, then FreeLLMAPI, Root cause from a 300 KB log: $0.100 (mean of 2 runs)</title><path d="M230,112 h158.08656153846155 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-158.08656153846155 z" fill="#f47230"/><text x="398.0865615384615" y="126" font-size="12" fill="#191919">$0.100<tspan fill="#666666">  (-47%)</tspan></text></g>
+<g><title>+ FreeLLMAPI only (no GPU), Root cause from a 300 KB log: $0.097 (mean of 2 runs)</title><path d="M230,132 h152.53383846153844 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-152.53383846153844 z" fill="#00b894"/><text x="392.53383846153844" y="146" font-size="12" fill="#191919">$0.097<tspan fill="#666666">  (-49%)</tspan></text></g>
+<text x="20" y="216.0" font-size="13" fill="#191919">Summary of a 148 KB doc</text>
+<g><title>Claude alone, Summary of a 148 KB doc: $0.226 (mean of 3 runs)</title><path d="M230,182 h361.6449999999999 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-361.6449999999999 z" fill="#257de0"/><text x="601.645" y="196" font-size="12" fill="#191919">$0.226<tspan fill="#666666"></tspan></text></g>
+<g><title>+ Ollama, then FreeLLMAPI, Summary of a 148 KB doc: $0.062 (mean of 2 runs)</title><path d="M230,202 h96.38129230769232 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-96.38129230769232 z" fill="#f47230"/><text x="336.3812923076923" y="216" font-size="12" fill="#191919">$0.062<tspan fill="#666666">  (-73%)</tspan></text></g>
+<g><title>+ FreeLLMAPI only (no GPU), Summary of a 148 KB doc: $0.094 (mean of 2 runs)</title><path d="M230,222 h148.47098461538462 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-148.47098461538462 z" fill="#00b894"/><text x="388.4709846153846" y="236" font-size="12" fill="#191919">$0.094<tspan fill="#666666">  (-58%)</tspan></text></g>
+<line x1="230" y1="86" x2="230" y2="246" stroke="#bbbbbb"/>
+</svg>

@@ -1,0 +1,24 @@
+{
+  "name": "hybrid-assist-local",
+  "owner": {
+    "name": "Jeethendra Kumar",
+    "url": "https://github.com/jeethk"
+  },
+  "metadata": {
+    "description": "Marketplace for the Hybrid Assist plugin (local-first model delegation for Claude Code)."
+  },
+  "plugins": [
+    {
+      "name": "hybrid-assist",
+      "source": "./",
+      "description": "Local-first model delegation for Claude Code: local Ollama models, then optional hosted tiers such as FreeLLMAPI, with Claude as the final reviewer. Returns checked proposals; can save checked drafts to new files if you allow it.",
+      "version": "2.5.0",
+      "author": {
+        "name": "Jeethendra Kumar",
+        "url": "https://github.com/jeethk"
+      },
+      "homepage": "https://github.com/jeethk/hybrid-assist",
+      "license": "MIT"
+    }
+  ]
+}

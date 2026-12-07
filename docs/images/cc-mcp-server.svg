@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="952" height="286" viewBox="0 0 952 286">
+<rect width="952" height="286" rx="10" fill="#1e1e1e"/>
+<rect width="952" height="28" rx="10" fill="#2d2d2d"/><rect y="18" width="952" height="10" fill="#2d2d2d"/>
+<circle cx="18" cy="14" r="6" fill="#ff5f57"/><circle cx="38" cy="14" r="6" fill="#febc2e"/><circle cx="58" cy="14" r="6" fill="#28c840"/>
+<text x="476.0" y="18" fill="#9da5b4" font-family="sans-serif" font-size="12" text-anchor="middle">Claude Code  /mcp → plugin:hybrid-assist</text>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="14" xml:space="preserve">
+<text x="30.8" y="51" fill="#d4d4d4" font-weight="bold" textLength="285.6" lengthAdjust="spacingAndGlyphs">plugin:hybrid-assist:hybrid-assist</text>
+<text x="30.8" y="69" fill="#949494" textLength="84.0" lengthAdjust="spacingAndGlyphs">MCP server</text>
+<text x="30.8" y="105" fill="#d4d4d4" font-weight="bold" textLength="58.8" lengthAdjust="spacingAndGlyphs">Status:</text>
+<text x="156.8" y="105" fill="#87d787" textLength="16.8" lengthAdjust="spacingAndGlyphs">✔ </text>
+<text x="173.6" y="105" fill="#d4d4d4" textLength="75.6" lengthAdjust="spacingAndGlyphs">connected</text>
+<text x="30.8" y="123" fill="#d4d4d4" font-weight="bold" textLength="58.8" lengthAdjust="spacingAndGlyphs">Plugin:</text>
+<text x="89.6" y="123" fill="#d4d4d4" textLength="176.4" lengthAdjust="spacingAndGlyphs">        hybrid-assist</text>
+<text x="30.8" y="141" fill="#d4d4d4" font-weight="bold" textLength="109.2" lengthAdjust="spacingAndGlyphs">Capabilities:</text>
+<text x="140.0" y="141" fill="#d4d4d4" textLength="75.6" lengthAdjust="spacingAndGlyphs">  9 tools</text>
+<text x="30.8" y="177" fill="#afd7ff" textLength="8.4" lengthAdjust="spacingAndGlyphs">❯</text>
+<text x="47.6" y="177" fill="#afd7ff" textLength="84.0" lengthAdjust="spacingAndGlyphs">View tools</text>
+<text x="14.0" y="195" fill="#d4d4d4" textLength="109.2" lengthAdjust="spacingAndGlyphs">    Reconnect</text>
+<text x="14.0" y="213" fill="#d4d4d4" textLength="226.8" lengthAdjust="spacingAndGlyphs">    Disable in this project</text>
+<text x="14.0" y="231" fill="#d4d4d4" textLength="67.2" lengthAdjust="spacingAndGlyphs">    Back</text>
+<text x="30.8" y="267" fill="#949494" textLength="420.0" lengthAdjust="spacingAndGlyphs">↑/↓ to navigate · Enter to select · Esc to go back</text>
+</g></svg>

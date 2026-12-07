@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="952" height="502" viewBox="0 0 952 502">
+<rect width="952" height="502" rx="10" fill="#1e1e1e"/>
+<rect width="952" height="28" rx="10" fill="#2d2d2d"/><rect y="18" width="952" height="10" fill="#2d2d2d"/>
+<circle cx="18" cy="14" r="6" fill="#ff5f57"/><circle cx="38" cy="14" r="6" fill="#febc2e"/><circle cx="58" cy="14" r="6" fill="#28c840"/>
+<text x="476.0" y="18" fill="#9da5b4" font-family="sans-serif" font-size="12" text-anchor="middle">Claude Code  /plugin → Hybrid Assist → Configure options</text>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="14" xml:space="preserve">
+<text x="30.8" y="69" fill="#d4d4d4" font-weight="bold" textLength="453.6" lengthAdjust="spacingAndGlyphs">Configure Hybrid Assist (local-first model delegation)</text>
+<text x="30.8" y="87" fill="#949494" textLength="117.6" lengthAdjust="spacingAndGlyphs">Plugin options</text>
+<text x="30.8" y="123" fill="#afd7ff" textLength="16.8" lengthAdjust="spacingAndGlyphs">❯ </text>
+<text x="47.6" y="123" fill="#d4d4d4" textLength="327.6" lengthAdjust="spacingAndGlyphs">① Local · Use local models             </text>
+<text x="375.2" y="123" fill="#949494" textLength="16.8" lengthAdjust="spacingAndGlyphs">◀ </text>
+<text x="392.0" y="123" fill="#d4d4d4" textLength="33.6" lengthAdjust="spacingAndGlyphs">true</text>
+<text x="425.6" y="123" fill="#949494" textLength="16.8" lengthAdjust="spacingAndGlyphs"> ▶</text>
+<text x="47.6" y="141" fill="#949494" textLength="327.6" lengthAdjust="spacingAndGlyphs">① Local · Ollama base URL              </text>
+<text x="375.2" y="141" fill="#d4d4d4" textLength="184.8" lengthAdjust="spacingAndGlyphs">http://127.0.0.1:11434</text>
+<text x="47.6" y="159" fill="#949494" textLength="327.6" lengthAdjust="spacingAndGlyphs">① Local · Preload model at startup     </text>
+<text x="47.6" y="177" fill="#949494" textLength="327.6" lengthAdjust="spacingAndGlyphs">① Local · Default data classification  </text>
+<text x="375.2" y="177" fill="#d4d4d4" textLength="67.2" lengthAdjust="spacingAndGlyphs">internal</text>
+<text x="47.6" y="195" fill="#949494" textLength="327.6" lengthAdjust="spacingAndGlyphs">② ③ Hosted tiers · Enable              </text>
+<text x="375.2" y="195" fill="#d4d4d4" textLength="33.6" lengthAdjust="spacingAndGlyphs">true</text>
+<text x="47.6" y="213" fill="#949494" textLength="327.6" lengthAdjust="spacingAndGlyphs">② Tier 1 · Provider name               </text>
+<text x="375.2" y="213" fill="#d4d4d4" textLength="84.0" lengthAdjust="spacingAndGlyphs">FreeLLMAPI</text>
+<text x="47.6" y="231" fill="#949494" textLength="327.6" lengthAdjust="spacingAndGlyphs">② Tier 1 · API protocol                </text>
+<text x="375.2" y="231" fill="#d4d4d4" textLength="50.4" lengthAdjust="spacingAndGlyphs">openai</text>
+<text x="47.6" y="249" fill="#949494" textLength="327.6" lengthAdjust="spacingAndGlyphs">② Tier 1 · Base URL                    </text>
+<text x="375.2" y="249" fill="#d4d4d4" textLength="210.0" lengthAdjust="spacingAndGlyphs">http://127.0.0.1:31415/v1</text>
+<text x="47.6" y="267" fill="#949494" textLength="327.6" lengthAdjust="spacingAndGlyphs">② Tier 1 · Model id (optional)         </text>
+<text x="375.2" y="267" fill="#d4d4d4" textLength="151.2" lengthAdjust="spacingAndGlyphs">auto, gpt-oss-120b</text>
+<text x="47.6" y="285" fill="#949494" textLength="420.0" lengthAdjust="spacingAndGlyphs">② Tier 1 · API key                     (unchanged)</text>
+<text x="47.6" y="303" fill="#949494" textLength="327.6" lengthAdjust="spacingAndGlyphs">③ Tier 2 · Provider name               </text>
+<text x="47.6" y="321" fill="#949494" textLength="327.6" lengthAdjust="spacingAndGlyphs">③ Tier 2 · API protocol                </text>
+<text x="375.2" y="321" fill="#d4d4d4" textLength="50.4" lengthAdjust="spacingAndGlyphs">openai</text>
+<text x="47.6" y="339" fill="#949494" textLength="327.6" lengthAdjust="spacingAndGlyphs">③ Tier 2 · Base URL                    </text>
+<text x="47.6" y="357" fill="#949494" textLength="327.6" lengthAdjust="spacingAndGlyphs">③ Tier 2 · Model id (optional)         </text>
+<text x="47.6" y="375" fill="#949494" textLength="327.6" lengthAdjust="spacingAndGlyphs">③ Tier 2 · API key                     </text>
+<text x="47.6" y="393" fill="#949494" textLength="327.6" lengthAdjust="spacingAndGlyphs">④ Files · Write new files              </text>
+<text x="375.2" y="393" fill="#d4d4d4" textLength="33.6" lengthAdjust="spacingAndGlyphs">true</text>
+<text x="14.0" y="429" fill="#d4d4d4" textLength="67.2" lengthAdjust="spacingAndGlyphs">    Save</text>
+<text x="30.8" y="465" fill="#949494" textLength="840.0" lengthAdjust="spacingAndGlyphs">Turn off when this machine cannot run local models: tasks then start at hosted tier 1. Also handled </text>
+<text x="30.8" y="483" fill="#949494" textLength="361.2" lengthAdjust="spacingAndGlyphs">automatically when Ollama is not reachable.</text>
+</g></svg>

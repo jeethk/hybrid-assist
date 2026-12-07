@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hybrid-assist"
+version = "2.5.0"
+description = "Local-first model delegation layer for Claude Code (Ollama + policy-controlled hosted escalation)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Jeethendra Kumar" }]
+dependencies = []  # stdlib only at runtime: the plugin needs no install step
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+hybrid-assist = "hybrid_assist.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests", "src"]
+
+[project.urls]
+Homepage = "https://github.com/jeethk/hybrid-assist"
+Repository = "https://github.com/jeethk/hybrid-assist"
+Issues = "https://github.com/jeethk/hybrid-assist/issues"

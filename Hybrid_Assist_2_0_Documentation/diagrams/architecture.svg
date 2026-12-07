@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="980" viewBox="0 0 1440 980">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+  <style>
+    .h{font:700 30px Arial;fill:#172033}.sub{font:16px Arial;fill:#475569}
+    .t{font:700 19px Arial;fill:#172033}.s{font:15px Arial;fill:#475569}
+    .box{stroke-width:2;rx:18;ry:18}.line{stroke:#64748b;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+</defs>
+<rect width="1440" height="980" fill="#f8fafc"/>
+<text x="720" y="52" text-anchor="middle" class="h">Hybrid Assist 2.0 — Logical Architecture</text>
+<text x="720" y="82" text-anchor="middle" class="sub">Claude Code orchestrates · Hybrid Assist routes and governs · Models return proposals</text>
+<rect x="440" y="115" width="560" height="100" fill="#ede9fe" stroke="#7c3aed" class="box"/>
+<text x="720" y="154" text-anchor="middle" class="t">Claude Code — Primary Orchestrator</text>
+<text x="720" y="184" text-anchor="middle" class="s">Intent · Planning · Delegation · Final review · Apply approved changes</text>
+<path d="M720 215 V255" class="line"/>
+<rect x="210" y="265" width="1020" height="360" fill="#ffffff" stroke="#334155" class="box"/>
+<text x="720" y="305" text-anchor="middle" class="t">Hybrid Assist Core</text>
+<text x="720" y="333" text-anchor="middle" class="s">MCP interface · Provider-neutral orchestration · Policy-enforced execution</text>
+<rect x="255" y="365" width="270" height="92" fill="#dbeafe" stroke="#2563eb" class="box"/>
+<text x="390" y="402" text-anchor="middle" class="t">Task &amp; Capability Router</text>
+<text x="390" y="430" text-anchor="middle" class="s">Task type · Capability · Strategy</text>
+<rect x="585" y="365" width="270" height="92" fill="#dcfce7" stroke="#16a34a" class="box"/>
+<text x="720" y="402" text-anchor="middle" class="t">Model Registry</text>
+<text x="720" y="430" text-anchor="middle" class="s">Discovery · Health · Evidence</text>
+<rect x="915" y="365" width="270" height="92" fill="#fef3c7" stroke="#d97706" class="box"/>
+<text x="1050" y="402" text-anchor="middle" class="t">Policy Manager</text>
+<text x="1050" y="430" text-anchor="middle" class="s">Privacy · Redaction · Permissions</text>
+<rect x="255" y="490" width="270" height="92" fill="#f3e8ff" stroke="#9333ea" class="box"/>
+<text x="390" y="527" text-anchor="middle" class="t">Execution Manager</text>
+<text x="390" y="555" text-anchor="middle" class="s">Sequential · Parallel · Escalation</text>
+<rect x="585" y="490" width="270" height="92" fill="#e0f2fe" stroke="#0284c7" class="box"/>
+<text x="720" y="527" text-anchor="middle" class="t">Evaluation Engine</text>
+<text x="720" y="555" text-anchor="middle" class="s">Validation · Comparison · Provenance</text>
+<rect x="915" y="490" width="270" height="92" fill="#f1f5f9" stroke="#475569" class="box"/>
+<text x="1050" y="527" text-anchor="middle" class="t">Observability</text>
+<text x="1050" y="555" text-anchor="middle" class="s">Traces · Latency · Outcomes</text>
+<path d="M720 625 V680" class="line"/>
+<rect x="100" y="695" width="360" height="155" fill="#dcfce7" stroke="#16a34a" class="box"/>
+<text x="280" y="735" text-anchor="middle" class="t">Local inference — Ollama</text>
+<text x="280" y="770" text-anchor="middle" class="s">Qwen 3.5 9B · MiMo V2.6 · Granite 4.2 8B</text>
+<text x="280" y="805" text-anchor="middle" class="s">Local-first · Runtime discovery · VRAM-aware</text>
+<rect x="540" y="695" width="360" height="155" fill="#dbeafe" stroke="#2563eb" class="box"/>
+<text x="720" y="735" text-anchor="middle" class="t">Hosted inference — Optional</text>
+<text x="720" y="770" text-anchor="middle" class="s">FreeLLMAPI · Kilo Gateway · Other adapters</text>
+<text x="720" y="805" text-anchor="middle" class="s">Automatic escalation only when policy permits</text>
+<rect x="980" y="695" width="360" height="155" fill="#ede9fe" stroke="#7c3aed" class="box"/>
+<text x="1160" y="735" text-anchor="middle" class="t">Claude finalization</text>
+<text x="1160" y="770" text-anchor="middle" class="s">Review findings · Resolve conflicts</text>
+<text x="1160" y="805" text-anchor="middle" class="s">Apply proposals via Claude Code workflow</text>
+<path d="M510 625 V670 H280 V695" class="line"/>
+<path d="M720 625 V695" class="line"/>
+<path d="M930 625 V670 H1160 V695" class="line"/>
+<text x="720" y="920" text-anchor="middle" class="sub">Delegated models never write to the working tree or execute commands. Claude reviews and applies proposals.</text>
+</svg>

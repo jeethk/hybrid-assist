@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Terminal CLI wrapper: hybrid-assist status | delegate | route | benchmark | policy | traces
+set -euo pipefail
+SELF="$(readlink -f "${BASH_SOURCE[0]}")"
+ROOT="$(cd "$(dirname "$SELF")/.." && pwd)"
+# shellcheck source=scripts/find_python.sh
+source "$ROOT/scripts/find_python.sh"
+PY="$(find_python)" || { echo "hybrid-assist: Python 3.11+ is required" >&2; exit 1; }
+export PYTHONPATH="$ROOT/src${PYTHONPATH:+:$PYTHONPATH}"
+exec "$PY" -m hybrid_assist "$@"

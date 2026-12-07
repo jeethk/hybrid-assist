@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="952" height="484" viewBox="0 0 952 484">
+<rect width="952" height="484" rx="10" fill="#1e1e1e"/>
+<rect width="952" height="28" rx="10" fill="#2d2d2d"/><rect y="18" width="952" height="10" fill="#2d2d2d"/>
+<circle cx="18" cy="14" r="6" fill="#ff5f57"/><circle cx="38" cy="14" r="6" fill="#febc2e"/><circle cx="58" cy="14" r="6" fill="#28c840"/>
+<text x="476.0" y="18" fill="#9da5b4" font-family="sans-serif" font-size="12" text-anchor="middle">Claude Code  “Use hybrid-assist to create tests/test_billing.py”</text>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="14" xml:space="preserve">
+<text x="14.0" y="51" fill="#ffffff" textLength="8.4" lengthAdjust="spacingAndGlyphs">●</text>
+<text x="22.4" y="51" fill="#d4d4d4" textLength="92.4" lengthAdjust="spacingAndGlyphs"> I created </text>
+<text x="114.8" y="51" fill="#afd7ff" textLength="176.4" lengthAdjust="spacingAndGlyphs">tests/test_billing.py</text>
+<text x="291.2" y="51" fill="#d4d4d4" textLength="369.6" lengthAdjust="spacingAndGlyphs"> using Hybrid Assist, and all 15 tests pass.</text>
+<text x="30.8" y="87" fill="#d4d4d4" font-weight="bold" textLength="218.4" lengthAdjust="spacingAndGlyphs">One thing you should know:</text>
+<text x="249.2" y="87" fill="#d4d4d4" textLength="151.2" lengthAdjust="spacingAndGlyphs"> the local model (</text>
+<text x="400.4" y="87" fill="#afd7ff" textLength="84.0" lengthAdjust="spacingAndGlyphs">qwen3.5:9b</text>
+<text x="484.4" y="87" fill="#d4d4d4" textLength="420.0" lengthAdjust="spacingAndGlyphs">) wrote code that didn&#x27;t compile, so Hybrid Assist</text>
+<text x="14.0" y="105" fill="#d4d4d4" textLength="512.4" lengthAdjust="spacingAndGlyphs">  passed the task to a hosted model (FreeLLMAPI). That means </text>
+<text x="526.4" y="105" fill="#afd7ff" textLength="117.6" lengthAdjust="spacingAndGlyphs">src/billing.py</text>
+<text x="644.0" y="105" fill="#d4d4d4" textLength="268.8" lengthAdjust="spacingAndGlyphs"> was sent off your machine. Your</text>
+<text x="14.0" y="123" fill="#d4d4d4" textLength="680.4" lengthAdjust="spacingAndGlyphs">  workspace policy allows this. If you&#x27;d rather keep this project local, mark it </text>
+<text x="694.4" y="123" fill="#afd7ff" textLength="84.0" lengthAdjust="spacingAndGlyphs">restricted</text>
+<text x="778.4" y="123" fill="#d4d4d4" textLength="92.4" lengthAdjust="spacingAndGlyphs"> or use the</text>
+<text x="30.8" y="141" fill="#afd7ff" textLength="84.0" lengthAdjust="spacingAndGlyphs">local_only</text>
+<text x="114.8" y="141" fill="#d4d4d4" textLength="84.0" lengthAdjust="spacingAndGlyphs"> strategy.</text>
+<text x="30.8" y="177" fill="#d4d4d4" font-weight="bold" textLength="168.0" lengthAdjust="spacingAndGlyphs">What the tests cover</text>
+<text x="198.8" y="177" fill="#d4d4d4" textLength="235.2" lengthAdjust="spacingAndGlyphs">, for all four functions in </text>
+<text x="434.0" y="177" fill="#afd7ff" textLength="117.6" lengthAdjust="spacingAndGlyphs">src/billing.py</text>
+<text x="551.6" y="177" fill="#d4d4d4" textLength="8.4" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="14.0" y="195" fill="#d4d4d4" textLength="33.6" lengthAdjust="spacingAndGlyphs">  - </text>
+<text x="47.6" y="195" fill="#afd7ff" font-weight="bold" textLength="100.8" lengthAdjust="spacingAndGlyphs">parse_amount</text>
+<text x="148.4" y="195" fill="#d4d4d4" font-weight="bold" textLength="8.4" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="156.8" y="195" fill="#d4d4d4" textLength="84.0" lengthAdjust="spacingAndGlyphs"> removing </text>
+<text x="240.8" y="195" fill="#afd7ff" textLength="8.4" lengthAdjust="spacingAndGlyphs">€</text>
+<text x="249.2" y="195" fill="#d4d4d4" textLength="16.8" lengthAdjust="spacingAndGlyphs">, </text>
+<text x="266.0" y="195" fill="#afd7ff" textLength="8.4" lengthAdjust="spacingAndGlyphs">$</text>
+<text x="274.4" y="195" fill="#d4d4d4" textLength="630.0" lengthAdjust="spacingAndGlyphs"> and commas, trimming spaces, and errors on empty, blank or negative input.</text>
+<text x="14.0" y="213" fill="#d4d4d4" textLength="33.6" lengthAdjust="spacingAndGlyphs">  - </text>
+<text x="47.6" y="213" fill="#afd7ff" font-weight="bold" textLength="117.6" lengthAdjust="spacingAndGlyphs">apply_discount</text>
+<text x="165.2" y="213" fill="#d4d4d4" font-weight="bold" textLength="8.4" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="173.6" y="213" fill="#d4d4d4" textLength="764.4" lengthAdjust="spacingAndGlyphs"> 0%, 100%, 25% and 33%, rounding to cents, and errors for percentages below 0 or above 100.</text>
+<text x="14.0" y="231" fill="#d4d4d4" textLength="33.6" lengthAdjust="spacingAndGlyphs">  - </text>
+<text x="47.6" y="231" fill="#afd7ff" font-weight="bold" textLength="92.4" lengthAdjust="spacingAndGlyphs">compute_tax</text>
+<text x="140.0" y="231" fill="#d4d4d4" font-weight="bold" textLength="8.4" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="148.4" y="231" fill="#d4d4d4" textLength="722.4" lengthAdjust="spacingAndGlyphs"> each country rate, lowercase country codes, rounding (e.g. 200.55 × 18% → 36.10), and</text>
+<text x="47.6" y="249" fill="#afd7ff" textLength="67.2" lengthAdjust="spacingAndGlyphs">KeyError</text>
+<text x="114.8" y="249" fill="#d4d4d4" textLength="201.6" lengthAdjust="spacingAndGlyphs"> for an unknown country.</text>
+<text x="14.0" y="267" fill="#d4d4d4" textLength="33.6" lengthAdjust="spacingAndGlyphs">  - </text>
+<text x="47.6" y="267" fill="#afd7ff" font-weight="bold" textLength="109.2" lengthAdjust="spacingAndGlyphs">invoice_total</text>
+<text x="156.8" y="267" fill="#d4d4d4" font-weight="bold" textLength="8.4" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="165.2" y="267" fill="#d4d4d4" textLength="772.8" lengthAdjust="spacingAndGlyphs"> a full worked example with discount and tax, an empty invoice, and an error when a quantity</text>
+<text x="14.0" y="285" fill="#d4d4d4" textLength="75.6" lengthAdjust="spacingAndGlyphs">    is 0.</text>
+<text x="14.0" y="321" fill="#d4d4d4" textLength="907.2" lengthAdjust="spacingAndGlyphs">  I checked the expected values against the source by hand. pytest isn&#x27;t installed in this environment, so I</text>
+<text x="14.0" y="339" fill="#d4d4d4" textLength="697.2" lengthAdjust="spacingAndGlyphs">  ran the tests in a temporary virtualenv in the scratchpad, and they passed there.</text>
+<text x="30.8" y="375" fill="#d4d4d4" font-weight="bold" textLength="294.0" lengthAdjust="spacingAndGlyphs">Two gaps, which I left as they are:</text>
+<text x="14.0" y="393" fill="#d4d4d4" textLength="705.6" lengthAdjust="spacingAndGlyphs">  - No test checks the half-up rounding boundary exactly (an amount ending in .005).</text>
+<text x="14.0" y="411" fill="#d4d4d4" textLength="420.0" lengthAdjust="spacingAndGlyphs">  - No test covers text that isn&#x27;t a number, like </text>
+<text x="434.0" y="411" fill="#afd7ff" textLength="42.0" lengthAdjust="spacingAndGlyphs">&quot;abc&quot;</text>
+<text x="476.0" y="411" fill="#d4d4d4" textLength="16.8" lengthAdjust="spacingAndGlyphs">. </text>
+<text x="492.8" y="411" fill="#afd7ff" textLength="100.8" lengthAdjust="spacingAndGlyphs">parse_amount</text>
+<text x="593.6" y="411" fill="#d4d4d4" textLength="67.2" lengthAdjust="spacingAndGlyphs"> raises </text>
+<text x="660.8" y="411" fill="#afd7ff" textLength="201.6" lengthAdjust="spacingAndGlyphs">decimal.InvalidOperation</text>
+<text x="862.4" y="411" fill="#d4d4d4" textLength="58.8" lengthAdjust="spacingAndGlyphs"> there,</text>
+<text x="14.0" y="429" fill="#d4d4d4" textLength="67.2" lengthAdjust="spacingAndGlyphs">    not </text>
+<text x="81.2" y="429" fill="#afd7ff" textLength="84.0" lengthAdjust="spacingAndGlyphs">ValueError</text>
+<text x="165.2" y="429" fill="#d4d4d4" textLength="386.4" lengthAdjust="spacingAndGlyphs">, which may not be what its docstring implies.</text>
+<text x="14.0" y="465" fill="#949494" textLength="8.4" lengthAdjust="spacingAndGlyphs">✻</text>
+<text x="30.8" y="465" fill="#949494" textLength="285.6" lengthAdjust="spacingAndGlyphs">Crunched for 1m 34s · done 8:11 PM</text>
+</g></svg>

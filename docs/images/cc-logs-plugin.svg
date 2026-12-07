@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="952" height="682" viewBox="0 0 952 682">
+<rect width="952" height="682" rx="10" fill="#1e1e1e"/>
+<rect width="952" height="28" rx="10" fill="#2d2d2d"/><rect y="18" width="952" height="10" fill="#2d2d2d"/>
+<circle cx="18" cy="14" r="6" fill="#ff5f57"/><circle cx="38" cy="14" r="6" fill="#febc2e"/><circle cx="58" cy="14" r="6" fill="#28c840"/>
+<text x="476.0" y="18" fill="#9da5b4" font-family="sans-serif" font-size="12" text-anchor="middle">Claude Code  “Use hybrid-assist to find why orders-svc is returning 503s”</text>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="14" xml:space="preserve">
+<text x="14.0" y="51" fill="#87d787" textLength="8.4" lengthAdjust="spacingAndGlyphs">●</text>
+<text x="30.8" y="51" fill="#d4d4d4" font-weight="bold" textLength="42.0" lengthAdjust="spacingAndGlyphs">Skill</text>
+<text x="72.8" y="51" fill="#d4d4d4" textLength="201.6" lengthAdjust="spacingAndGlyphs">(hybrid-assist:delegate)</text>
+<text x="14.0" y="69" fill="#949494" textLength="42.0" lengthAdjust="spacingAndGlyphs">  ⎿  </text>
+<text x="56.0" y="69" fill="#d4d4d4" textLength="100.8" lengthAdjust="spacingAndGlyphs">Loaded skill</text>
+<text x="30.8" y="105" fill="#949494" textLength="394.8" lengthAdjust="spacingAndGlyphs">Called plugin:hybrid-assist:hybrid-assist, ran </text>
+<text x="425.6" y="105" fill="#949494" font-weight="bold" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="434.0" y="105" fill="#949494" textLength="126.0" lengthAdjust="spacingAndGlyphs"> shell command </text>
+<text x="14.0" y="141" fill="#ffffff" textLength="8.4" lengthAdjust="spacingAndGlyphs">●</text>
+<text x="22.4" y="141" fill="#d4d4d4" textLength="915.6" lengthAdjust="spacingAndGlyphs"> orders-svc started returning 503s because its database connection pool ran out. Both causes came in with the</text>
+<text x="14.0" y="159" fill="#d4d4d4" textLength="890.4" lengthAdjust="spacingAndGlyphs">  v2.3.1 deploy. I had the local model (granite4.2:8b) analyse the log through hybrid-assist, then checked</text>
+<text x="14.0" y="177" fill="#d4d4d4" textLength="327.6" lengthAdjust="spacingAndGlyphs">  its result against the log with grep.</text>
+<text x="30.8" y="213" fill="#d4d4d4" font-weight="bold" textLength="268.8" lengthAdjust="spacingAndGlyphs">What happened (2026-12-01, UTC):</text>
+<text x="14.0" y="231" fill="#d4d4d4" textLength="42.0" lengthAdjust="spacingAndGlyphs">  1. </text>
+<text x="56.0" y="231" fill="#d4d4d4" font-weight="bold" textLength="67.2" lengthAdjust="spacingAndGlyphs">13:27:57</text>
+<text x="123.2" y="231" fill="#d4d4d4" textLength="478.8" lengthAdjust="spacingAndGlyphs">: v2.3.1 rolls out and cuts the pool size from 50 to 20 (</text>
+<text x="602.0" y="231" fill="#afd7ff" textLength="201.6" lengthAdjust="spacingAndGlyphs">logs/orders-svc.log:1701</text>
+<text x="803.6" y="231" fill="#d4d4d4" textLength="8.4" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="56.0" y="249" fill="#afd7ff" textLength="252.0" lengthAdjust="spacingAndGlyphs">DB_POOL_SIZE=20, previously 50</text>
+<text x="308.0" y="249" fill="#d4d4d4" textLength="16.8" lengthAdjust="spacingAndGlyphs">).</text>
+<text x="14.0" y="267" fill="#d4d4d4" textLength="42.0" lengthAdjust="spacingAndGlyphs">  2. </text>
+<text x="56.0" y="267" fill="#d4d4d4" font-weight="bold" textLength="100.8" lengthAdjust="spacingAndGlyphs">From then on</text>
+<text x="156.8" y="267" fill="#d4d4d4" textLength="16.8" lengthAdjust="spacingAndGlyphs">, </text>
+<text x="173.6" y="267" fill="#afd7ff" textLength="184.8" lengthAdjust="spacingAndGlyphs">GET /api/orders/export</text>
+<text x="358.4" y="267" fill="#d4d4d4" textLength="445.2" lengthAdjust="spacingAndGlyphs"> requests are slow (about 1–3.5 s) and are logged as </text>
+<text x="803.6" y="267" fill="#afd7ff" textLength="126.0" lengthAdjust="spacingAndGlyphs">connection not </text>
+<text x="56.0" y="285" fill="#afd7ff" textLength="134.4" lengthAdjust="spacingAndGlyphs">returned to pool</text>
+<text x="190.4" y="285" fill="#d4d4d4" textLength="722.4" lengthAdjust="spacingAndGlyphs">. That message appears 96 times after the deploy and 0 times before it, so the leak is</text>
+<text x="14.0" y="303" fill="#d4d4d4" textLength="277.2" lengthAdjust="spacingAndGlyphs">     new in v2.3.1 (first one at </text>
+<text x="291.2" y="303" fill="#afd7ff" textLength="42.0" lengthAdjust="spacingAndGlyphs">:1715</text>
+<text x="333.2" y="303" fill="#d4d4d4" textLength="16.8" lengthAdjust="spacingAndGlyphs">).</text>
+<text x="14.0" y="321" fill="#d4d4d4" textLength="42.0" lengthAdjust="spacingAndGlyphs">  3. </text>
+<text x="56.0" y="321" fill="#d4d4d4" font-weight="bold" textLength="67.2" lengthAdjust="spacingAndGlyphs">13:37:58</text>
+<text x="123.2" y="321" fill="#d4d4d4" textLength="369.6" lengthAdjust="spacingAndGlyphs">: The leaked connections fill all 20 slots: </text>
+<text x="492.8" y="321" fill="#afd7ff" textLength="411.6" lengthAdjust="spacingAndGlyphs">timeout acquiring connection from pool (size=20, </text>
+<text x="56.0" y="339" fill="#afd7ff" textLength="184.8" lengthAdjust="spacingAndGlyphs">in_use=20, waiting=37)</text>
+<text x="240.8" y="339" fill="#d4d4d4" textLength="16.8" lengthAdjust="spacingAndGlyphs"> (</text>
+<text x="257.6" y="339" fill="#afd7ff" textLength="42.0" lengthAdjust="spacingAndGlyphs">:2314</text>
+<text x="299.6" y="339" fill="#d4d4d4" textLength="344.4" lengthAdjust="spacingAndGlyphs">). This error appears 133 times in total.</text>
+<text x="14.0" y="357" fill="#d4d4d4" textLength="42.0" lengthAdjust="spacingAndGlyphs">  4. </text>
+<text x="56.0" y="357" fill="#d4d4d4" font-weight="bold" textLength="168.0" lengthAdjust="spacingAndGlyphs">13:38:14 to 14:06:10</text>
+<text x="224.0" y="357" fill="#d4d4d4" textLength="655.2" lengthAdjust="spacingAndGlyphs">: The gateway reports 80 503s from orders-svc, across every endpoint including</text>
+<text x="56.0" y="375" fill="#afd7ff" textLength="92.4" lengthAdjust="spacingAndGlyphs">/api/health</text>
+<text x="148.4" y="375" fill="#d4d4d4" textLength="16.8" lengthAdjust="spacingAndGlyphs">, </text>
+<text x="165.2" y="375" fill="#afd7ff" textLength="100.8" lengthAdjust="spacingAndGlyphs">/api/catalog</text>
+<text x="266.0" y="375" fill="#d4d4d4" textLength="16.8" lengthAdjust="spacingAndGlyphs">, </text>
+<text x="282.8" y="375" fill="#afd7ff" textLength="75.6" lengthAdjust="spacingAndGlyphs">/api/cart</text>
+<text x="358.4" y="375" fill="#d4d4d4" textLength="42.0" lengthAdjust="spacingAndGlyphs"> and </text>
+<text x="400.4" y="375" fill="#afd7ff" textLength="92.4" lengthAdjust="spacingAndGlyphs">/api/orders</text>
+<text x="492.8" y="375" fill="#d4d4d4" textLength="92.4" lengthAdjust="spacingAndGlyphs"> (first at </text>
+<text x="585.2" y="375" fill="#afd7ff" textLength="42.0" lengthAdjust="spacingAndGlyphs">:2331</text>
+<text x="627.2" y="375" fill="#d4d4d4" textLength="16.8" lengthAdjust="spacingAndGlyphs">).</text>
+<text x="14.0" y="411" fill="#d4d4d4" textLength="915.6" lengthAdjust="spacingAndGlyphs">  The local model&#x27;s draft called the leak &quot;pre-existing&quot; and blamed it all on the smaller pool. That&#x27;s wrong:</text>
+<text x="14.0" y="429" fill="#d4d4d4" textLength="907.2" lengthAdjust="spacingAndGlyphs">  the leak only appears after the deploy. The smaller pool just makes it fail sooner. With 50 connections it</text>
+<text x="14.0" y="447" fill="#d4d4d4" textLength="277.2" lengthAdjust="spacingAndGlyphs">  would still run out eventually.</text>
+<text x="30.8" y="483" fill="#d4d4d4" font-weight="bold" textLength="92.4" lengthAdjust="spacingAndGlyphs">What to do:</text>
+<text x="14.0" y="501" fill="#d4d4d4" textLength="33.6" lengthAdjust="spacingAndGlyphs">  - </text>
+<text x="47.6" y="501" fill="#d4d4d4" font-weight="bold" textLength="33.6" lengthAdjust="spacingAndGlyphs">Now:</text>
+<text x="81.2" y="501" fill="#d4d4d4" textLength="831.6" lengthAdjust="spacingAndGlyphs"> roll back to the version before v2.3.1. Setting the pool back to 50 alone only delays the failure,</text>
+<text x="14.0" y="519" fill="#d4d4d4" textLength="277.2" lengthAdjust="spacingAndGlyphs">    because the leak keeps going.</text>
+<text x="14.0" y="537" fill="#d4d4d4" textLength="33.6" lengthAdjust="spacingAndGlyphs">  - </text>
+<text x="47.6" y="537" fill="#d4d4d4" font-weight="bold" textLength="33.6" lengthAdjust="spacingAndGlyphs">Fix:</text>
+<text x="81.2" y="537" fill="#d4d4d4" textLength="201.6" lengthAdjust="spacingAndGlyphs"> in the v2.3.1 diff for </text>
+<text x="282.8" y="537" fill="#afd7ff" textLength="151.2" lengthAdjust="spacingAndGlyphs">/api/orders/export</text>
+<text x="434.0" y="537" fill="#d4d4d4" textLength="453.6" lengthAdjust="spacingAndGlyphs">, find the path that doesn&#x27;t release its connection (a</text>
+<text x="14.0" y="555" fill="#d4d4d4" textLength="100.8" lengthAdjust="spacingAndGlyphs">    missing </text>
+<text x="114.8" y="555" fill="#afd7ff" textLength="58.8" lengthAdjust="spacingAndGlyphs">finally</text>
+<text x="173.6" y="555" fill="#d4d4d4" textLength="8.4" lengthAdjust="spacingAndGlyphs">/</text>
+<text x="182.0" y="555" fill="#afd7ff" textLength="42.0" lengthAdjust="spacingAndGlyphs">close</text>
+<text x="224.0" y="555" fill="#d4d4d4" textLength="680.4" lengthAdjust="spacingAndGlyphs">, or a connection held while streaming the response). Also check whether the pool</text>
+<text x="14.0" y="573" fill="#d4d4d4" textLength="243.6" lengthAdjust="spacingAndGlyphs">    change was meant to ship.</text>
+<text x="14.0" y="591" fill="#d4d4d4" textLength="33.6" lengthAdjust="spacingAndGlyphs">  - </text>
+<text x="47.6" y="591" fill="#d4d4d4" font-weight="bold" textLength="67.2" lengthAdjust="spacingAndGlyphs">Prevent:</text>
+<text x="114.8" y="591" fill="#d4d4d4" textLength="596.4" lengthAdjust="spacingAndGlyphs"> turn on the pool&#x27;s leak detection or a checkout timeout, and alert on </text>
+<text x="711.2" y="591" fill="#afd7ff" textLength="92.4" lengthAdjust="spacingAndGlyphs">waiting &gt; 0</text>
+<text x="803.6" y="591" fill="#d4d4d4" textLength="8.4" lengthAdjust="spacingAndGlyphs">.</text>
+<text x="14.0" y="609" fill="#d4d4d4" textLength="33.6" lengthAdjust="spacingAndGlyphs">  - </text>
+<text x="47.6" y="609" fill="#d4d4d4" font-weight="bold" textLength="126.0" lengthAdjust="spacingAndGlyphs">Separate issue:</text>
+<text x="173.6" y="609" fill="#d4d4d4" textLength="495.6" lengthAdjust="spacingAndGlyphs"> Redis latency is above its 30 ms threshold (e.g. 42 ms at </text>
+<text x="669.2" y="609" fill="#afd7ff" textLength="42.0" lengthAdjust="spacingAndGlyphs">:1706</text>
+<text x="711.2" y="609" fill="#d4d4d4" textLength="201.6" lengthAdjust="spacingAndGlyphs">). It&#x27;s worth a look but</text>
+<text x="14.0" y="627" fill="#d4d4d4" textLength="226.8" lengthAdjust="spacingAndGlyphs">    doesn&#x27;t cause the 503s.</text>
+<text x="14.0" y="663" fill="#949494" textLength="8.4" lengthAdjust="spacingAndGlyphs">✻</text>
+<text x="30.8" y="663" fill="#949494" textLength="252.0" lengthAdjust="spacingAndGlyphs">Churned for 51s · done 8:09 PM</text>
+</g></svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="952" height="484" viewBox="0 0 952 484">
+<rect width="952" height="484" rx="10" fill="#1e1e1e"/>
+<rect width="952" height="28" rx="10" fill="#2d2d2d"/><rect y="18" width="952" height="10" fill="#2d2d2d"/>
+<circle cx="18" cy="14" r="6" fill="#ff5f57"/><circle cx="38" cy="14" r="6" fill="#febc2e"/><circle cx="58" cy="14" r="6" fill="#28c840"/>
+<text x="476.0" y="18" fill="#9da5b4" font-family="sans-serif" font-size="12" text-anchor="middle">Claude Code  /hybrid-assist:status</text>
+<g font-family="DejaVu Sans Mono, Menlo, Consolas, Liberation Mono, monospace" font-size="14" xml:space="preserve">
+<rect x="14.0" y="37" width="8.4" height="18" fill="#3a3a3a"/>
+<text x="14.0" y="51" fill="#949494" textLength="8.4" lengthAdjust="spacingAndGlyphs">❯</text>
+<rect x="22.4" y="37" width="8.4" height="18" fill="#3a3a3a"/>
+<rect x="30.8" y="37" width="176.4" height="18" fill="#3a3a3a"/>
+<text x="30.8" y="51" fill="#ffffff" textLength="176.4" lengthAdjust="spacingAndGlyphs">/hybrid-assist:status</text>
+<text x="30.8" y="87" fill="#949494" textLength="352.8" lengthAdjust="spacingAndGlyphs">Called plugin:hybrid-assist:hybrid-assist </text>
+<text x="14.0" y="123" fill="#ffffff" textLength="8.4" lengthAdjust="spacingAndGlyphs">●</text>
+<text x="22.4" y="123" fill="#d4d4d4" textLength="428.4" lengthAdjust="spacingAndGlyphs"> Hybrid Assist is working, and I found no problems.</text>
+<text x="14.0" y="159" fill="#d4d4d4" textLength="33.6" lengthAdjust="spacingAndGlyphs">  - </text>
+<text x="47.6" y="159" fill="#d4d4d4" font-weight="bold" textLength="58.8" lengthAdjust="spacingAndGlyphs">Ollama:</text>
+<text x="106.4" y="159" fill="#d4d4d4" textLength="814.8" lengthAdjust="spacingAndGlyphs"> reachable, version 0.40.18. You&#x27;re on the default address (127.0.0.1:11434), and WSL is reaching</text>
+<text x="14.0" y="177" fill="#d4d4d4" textLength="100.8" lengthAdjust="spacingAndGlyphs">    it fine.</text>
+<text x="14.0" y="195" fill="#d4d4d4" textLength="33.6" lengthAdjust="spacingAndGlyphs">  - </text>
+<text x="47.6" y="195" fill="#d4d4d4" font-weight="bold" textLength="142.8" lengthAdjust="spacingAndGlyphs">Escalation order:</text>
+<text x="190.4" y="195" fill="#d4d4d4" textLength="554.4" lengthAdjust="spacingAndGlyphs"> local Ollama first, then FreeLLMAPI (hosted tier 1), then Claude.</text>
+<text x="14.0" y="213" fill="#d4d4d4" textLength="33.6" lengthAdjust="spacingAndGlyphs">  - </text>
+<text x="47.6" y="213" fill="#d4d4d4" font-weight="bold" textLength="109.2" lengthAdjust="spacingAndGlyphs">Local models:</text>
+<text x="14.0" y="231" fill="#d4d4d4" textLength="50.4" lengthAdjust="spacingAndGlyphs">    - </text>
+<text x="64.4" y="231" fill="#afd7ff" textLength="84.0" lengthAdjust="spacingAndGlyphs">qwen3.5:9b</text>
+<text x="148.4" y="231" fill="#d4d4d4" textLength="688.8" lengthAdjust="spacingAndGlyphs"> is loaded and held in memory for this session. It passed every benchmark it took.</text>
+<text x="14.0" y="249" fill="#d4d4d4" textLength="50.4" lengthAdjust="spacingAndGlyphs">    - </text>
+<text x="64.4" y="249" fill="#afd7ff" textLength="134.4" lengthAdjust="spacingAndGlyphs">mimo-v2.6:latest</text>
+<text x="198.8" y="249" fill="#d4d4d4" textLength="243.6" lengthAdjust="spacingAndGlyphs"> also passed every benchmark.</text>
+<text x="14.0" y="267" fill="#d4d4d4" textLength="50.4" lengthAdjust="spacingAndGlyphs">    - </text>
+<text x="64.4" y="267" fill="#afd7ff" textLength="109.2" lengthAdjust="spacingAndGlyphs">granite4.2:8b</text>
+<text x="173.6" y="267" fill="#d4d4d4" textLength="478.8" lengthAdjust="spacingAndGlyphs"> passed everything except reasoning, where it got 1 of 2.</text>
+<text x="14.0" y="285" fill="#d4d4d4" textLength="33.6" lengthAdjust="spacingAndGlyphs">  - </text>
+<text x="47.6" y="285" fill="#d4d4d4" font-weight="bold" textLength="58.8" lengthAdjust="spacingAndGlyphs">Hosted:</text>
+<text x="106.4" y="285" fill="#d4d4d4" textLength="814.8" lengthAdjust="spacingAndGlyphs"> turned on. FreeLLMAPI is ready (key set, 36 ms), with 2 models, both benchmarked. Its model list</text>
+<text x="14.0" y="303" fill="#d4d4d4" textLength="462.0" lengthAdjust="spacingAndGlyphs">    was refreshed at 20:07 today and Ollama&#x27;s at 10:28.</text>
+<text x="14.0" y="321" fill="#d4d4d4" textLength="33.6" lengthAdjust="spacingAndGlyphs">  - </text>
+<text x="47.6" y="321" fill="#d4d4d4" font-weight="bold" textLength="84.0" lengthAdjust="spacingAndGlyphs">Workspace:</text>
+<text x="131.6" y="321" fill="#d4d4d4" textLength="168.0" lengthAdjust="spacingAndGlyphs"> the policy file is </text>
+<text x="299.6" y="321" fill="#afd7ff" textLength="218.4" lengthAdjust="spacingAndGlyphs">.hybrid-assist/policy.toml</text>
+<text x="518.0" y="321" fill="#d4d4d4" textLength="386.4" lengthAdjust="spacingAndGlyphs">. The project is classed as &quot;internal&quot; and the</text>
+<text x="14.0" y="339" fill="#d4d4d4" textLength="310.8" lengthAdjust="spacingAndGlyphs">    policy allows hosted models here.</text>
+<text x="14.0" y="357" fill="#d4d4d4" textLength="33.6" lengthAdjust="spacingAndGlyphs">  - </text>
+<text x="47.6" y="357" fill="#d4d4d4" font-weight="bold" textLength="75.6" lengthAdjust="spacingAndGlyphs">Problems:</text>
+<text x="123.2" y="357" fill="#d4d4d4" textLength="772.8" lengthAdjust="spacingAndGlyphs"> no open circuit breakers, no discovery errors and no config or server warnings. The running</text>
+<text x="14.0" y="375" fill="#d4d4d4" textLength="739.2" lengthAdjust="spacingAndGlyphs">    server matches the code on disk, and Claude Code isn&#x27;t being sent through a gateway.</text>
+<text x="30.8" y="411" fill="#d4d4d4" font-weight="bold" textLength="84.0" lengthAdjust="spacingAndGlyphs">Next step:</text>
+<text x="114.8" y="411" fill="#d4d4d4" textLength="420.0" lengthAdjust="spacingAndGlyphs"> nothing is needed. If you want more evidence for </text>
+<text x="534.8" y="411" fill="#afd7ff" textLength="109.2" lengthAdjust="spacingAndGlyphs">granite4.2:8b</text>
+<text x="644.0" y="411" fill="#d4d4d4" textLength="184.8" lengthAdjust="spacingAndGlyphs"> on reasoning, re-run </text>
+<text x="828.8" y="411" fill="#afd7ff" textLength="109.2" lengthAdjust="spacingAndGlyphs">hybrid-assist</text>
+<text x="30.8" y="429" fill="#afd7ff" textLength="75.6" lengthAdjust="spacingAndGlyphs">benchmark</text>
+<text x="106.4" y="429" fill="#d4d4d4" textLength="58.8" lengthAdjust="spacingAndGlyphs"> on it.</text>
+<text x="14.0" y="465" fill="#949494" textLength="8.4" lengthAdjust="spacingAndGlyphs">✻</text>
+<text x="30.8" y="465" fill="#949494" textLength="235.2" lengthAdjust="spacingAndGlyphs">Brewed for 9s · done 8:07 PM</text>
+</g></svg>

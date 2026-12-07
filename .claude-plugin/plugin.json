@@ -1,0 +1,161 @@
+{
+  "name": "hybrid-assist",
+  "displayName": "Hybrid Assist (local-first model delegation)",
+  "version": "2.5.0",
+  "description": "Local-first model delegation for Claude Code: local Ollama models, then optional hosted tiers such as FreeLLMAPI, with Claude as the final reviewer. Returns checked proposals; can save checked drafts to new files if you allow it.",
+  "author": {
+    "name": "Jeethendra Kumar",
+    "url": "https://github.com/jeethk"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ollama",
+    "local-llm",
+    "delegation",
+    "mcp",
+    "multi-model",
+    "routing"
+  ],
+  "mcpServers": {
+    "hybrid-assist": {
+      "command": "bash",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/scripts/run_mcp.sh"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1",
+        "HYBRID_ASSIST_OLLAMA_ENABLED": "${user_config.ollama_enabled}",
+        "HYBRID_ASSIST_OLLAMA_BASE_URL": "${user_config.ollama_base_url}",
+        "HYBRID_ASSIST_DEFAULT_CLASSIFICATION": "${user_config.default_classification}",
+        "HYBRID_ASSIST_HOSTED_ENABLED": "${user_config.hosted_enabled}",
+        "HYBRID_ASSIST_HOSTED_NAME": "${user_config.hosted_name}",
+        "HYBRID_ASSIST_HOSTED_API_TYPE": "${user_config.hosted_api_type}",
+        "HYBRID_ASSIST_HOSTED_BASE_URL": "${user_config.hosted_base_url}",
+        "HYBRID_ASSIST_HOSTED_MODEL": "${user_config.hosted_model}",
+        "HYBRID_ASSIST_HOSTED_API_KEY": "${user_config.hosted_api_key}",
+        "HYBRID_ASSIST_HOSTED2_NAME": "${user_config.hosted2_name}",
+        "HYBRID_ASSIST_HOSTED2_API_TYPE": "${user_config.hosted2_api_type}",
+        "HYBRID_ASSIST_HOSTED2_BASE_URL": "${user_config.hosted2_base_url}",
+        "HYBRID_ASSIST_HOSTED2_MODEL": "${user_config.hosted2_model}",
+        "HYBRID_ASSIST_HOSTED2_API_KEY": "${user_config.hosted2_api_key}",
+        "HYBRID_ASSIST_OLLAMA_PRELOAD": "${user_config.ollama_preload}",
+        "HYBRID_ASSIST_WRITE_NEW_FILES": "${user_config.write_new_files}"
+      }
+    }
+  },
+  "userConfig": {
+    "ollama_enabled": {
+      "type": "boolean",
+      "title": "① Local · Use local models",
+      "description": "Turn off when this machine cannot run local models: tasks then start at hosted tier 1. Also handled automatically when Ollama is not reachable.",
+      "default": true
+    },
+    "ollama_base_url": {
+      "type": "string",
+      "title": "① Local · Ollama base URL",
+      "description": "Layer 1 (always tried first). Where Ollama listens. On WSL with Ollama on Windows, use the Windows host address instead of 127.0.0.1.",
+      "default": "http://127.0.0.1:11434"
+    },
+    "ollama_preload": {
+      "type": "string",
+      "title": "① Local · Preload model at startup",
+      "description": "Load a local model into the GPU as soon as the plugin starts, so the first delegation does not wait 5-15 s for it. auto = the best benchmarked local model; off = load on first use; or a model name such as qwen3.5:9b. Held while the plugin runs (about 6-7 GB VRAM), freed when Claude Code or the plugin stops.",
+      "default": "auto"
+    },
+    "default_classification": {
+      "type": "string",
+      "title": "① Local · Default data classification",
+      "description": "For workspaces without .hybrid-assist/policy.toml. internal = local only unless the workspace policy allows hosted; restricted = never leaves the machine; public = may use hosted tiers.",
+      "options": [
+        "internal",
+        "restricted",
+        "public"
+      ],
+      "default": "internal"
+    },
+    "hosted_enabled": {
+      "type": "boolean",
+      "title": "② ③ Hosted tiers · Enable",
+      "description": "Turns on hosted escalation for both tiers below: local → tier 1 → tier 2, each subject to the workspace data policy. If every layer fails, Claude handles the task itself.",
+      "default": false
+    },
+    "hosted_name": {
+      "type": "string",
+      "title": "② Tier 1 · Provider name",
+      "description": "Layer 2: first hosted fallback, tried when the local model fails. A label for traces and workspace policies, e.g. freellmapi.",
+      "default": "default"
+    },
+    "hosted_api_type": {
+      "type": "string",
+      "title": "② Tier 1 · API protocol",
+      "description": "openai = OpenAI-compatible /chat/completions (FreeLLMAPI, OpenRouter, Kilo...). anthropic = Anthropic Messages-compatible /v1/messages.",
+      "options": [
+        "openai",
+        "anthropic"
+      ],
+      "default": "openai"
+    },
+    "hosted_base_url": {
+      "type": "string",
+      "title": "② Tier 1 · Base URL",
+      "description": "For openai type, the URL before /chat/completions, e.g. https://example.com/v1.",
+      "default": ""
+    },
+    "hosted_model": {
+      "type": "string",
+      "title": "② Tier 1 · Model id (optional)",
+      "description": "Leave empty to use every chat model the provider lists (FreeLLMAPI, OpenRouter...): the list is fetched at launch and cached. Or give ids or globs, comma-separated, e.g. auto or *llama*,*qwen*.",
+      "default": ""
+    },
+    "hosted_api_key": {
+      "type": "string",
+      "title": "② Tier 1 · API key",
+      "description": "Tier 1 provider key. Kept in Claude Code's secure storage, never in settings files.",
+      "sensitive": true,
+      "default": ""
+    },
+    "hosted2_name": {
+      "type": "string",
+      "title": "③ Tier 2 · Provider name",
+      "description": "Layer 3: second hosted fallback, tried only when tier 1 fails or is unavailable. Leave the tier 2 fields empty to use one hosted tier.",
+      "default": "tier2"
+    },
+    "hosted2_api_type": {
+      "type": "string",
+      "title": "③ Tier 2 · API protocol",
+      "description": "openai = OpenAI-compatible /chat/completions. anthropic = Anthropic Messages-compatible /v1/messages.",
+      "options": [
+        "openai",
+        "anthropic"
+      ],
+      "default": "openai"
+    },
+    "hosted2_base_url": {
+      "type": "string",
+      "title": "③ Tier 2 · Base URL",
+      "description": "For openai type, the URL before /chat/completions.",
+      "default": ""
+    },
+    "hosted2_model": {
+      "type": "string",
+      "title": "③ Tier 2 · Model id (optional)",
+      "description": "Leave empty to use every chat model the tier 2 provider lists, or give ids or globs, comma-separated.",
+      "default": ""
+    },
+    "hosted2_api_key": {
+      "type": "string",
+      "title": "③ Tier 2 · API key",
+      "description": "Tier 2 provider key. Kept in Claude Code's secure storage, never in settings files.",
+      "sensitive": true,
+      "default": ""
+    },
+    "write_new_files": {
+      "type": "boolean",
+      "title": "④ Files · Write new files",
+      "description": "Let hybrid_delegate save a checked draft (code, tests, docs) to a NEW file you name, so Claude reviews it instead of re-typing it. Never overwrites, never outside the project, never into .git or secret paths. A project can forbid it with allow_new_files = false in .hybrid-assist/policy.toml.",
+      "default": false
+    }
+  },
+  "homepage": "https://github.com/jeethk/hybrid-assist",
+  "repository": "https://github.com/jeethk/hybrid-assist"
+}
